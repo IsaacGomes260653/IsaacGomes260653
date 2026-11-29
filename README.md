@@ -29,6 +29,8 @@
 <!-- ATIVIDADE:INICIO -->
 <!-- Gerado pelo workflow atividade.yml a partir dos eventos públicos do GitHub. Não edite aqui. -->
 
+- ⬆️ **[`main`](https://github.com/IsaacGomes260653/ceub_projeto_seminario_web_2026-1/commit/204b8bdcd3010686a3ab6e4478669fbe25abeba4)** · [ceub\_projeto\_seminario\_web\_2026-1](https://github.com/IsaacGomes260653/ceub_projeto_seminario_web_2026-1)<br>
+  <sub>Commits enviados · <em>Pushed commits</em> · 26/11/2026</sub>
 - ⬆️ **[`main`](https://github.com/IsaacGomes260653/estudos-javascript/commit/d08ea4575ec10b039303ac582b10ee3c2f49b7a4)** · [estudos-javascript](https://github.com/IsaacGomes260653/estudos-javascript)<br>
   <sub>Commits enviados · <em>Pushed commits</em> · 26/11/2026</sub>
 - ⬆️ **[`main`](https://github.com/IsaacGomes260653/estudos-javascript/commit/b111400a7530e3ff664b9bf23ac485e08a4e1d37)** · [estudos-javascript](https://github.com/IsaacGomes260653/estudos-javascript)<br>
@@ -43,8 +45,6 @@
   <sub>PR mesclado · <em>Merged pull request</em> · 18/11/2026</sub>
 - 🔀 **[feat: Íris no ar e perfil mais enxuto, leve e pontual](https://github.com/IsaacGomes260653/IsaacGomes260653/pull/38)** · [IsaacGomes260653](https://github.com/IsaacGomes260653/IsaacGomes260653)<br>
   <sub>PR mesclado · <em>Merged pull request</em> · 18/11/2026</sub>
-- 📝 **[#39 Teste do painel de estudos (branch de teste, será fechada)](https://github.com/IsaacGomes260653/IsaacGomes260653/issues/39)** · [IsaacGomes260653](https://github.com/IsaacGomes260653/IsaacGomes260653)<br>
-  <sub>Issue aberta · <em>Opened issue</em> · 18/11/2026</sub>
 <!-- ATIVIDADE:FIM -->
 
 </details>
