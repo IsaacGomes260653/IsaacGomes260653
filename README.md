@@ -29,6 +29,10 @@
 <!-- ATIVIDADE:INICIO -->
 <!-- Gerado pelo workflow atividade.yml a partir dos eventos públicos do GitHub. Não edite aqui. -->
 
+- ⬆️ **[`feature/filtro-categoria`](https://github.com/IsaacGomes260653/minimercadob/commit/6ac0a87273519f97f48d0575a420783ab28bd5a2)** · [minimercadob](https://github.com/IsaacGomes260653/minimercadob)<br>
+  <sub>Commits enviados · <em>Pushed commits</em> · 01/12/2026</sub>
+- 📝 **[#1 Filtrar o catálogo por categoria](https://github.com/IsaacGomes260653/minimercadob/issues/1)** · [minimercadob](https://github.com/IsaacGomes260653/minimercadob)<br>
+  <sub>Issue aberta · <em>Opened issue</em> · 01/12/2026</sub>
 - ⬆️ **[`main`](https://github.com/IsaacGomes260653/ceub_projeto_seminario_web_2026-1/commit/204b8bdcd3010686a3ab6e4478669fbe25abeba4)** · [ceub\_projeto\_seminario\_web\_2026-1](https://github.com/IsaacGomes260653/ceub_projeto_seminario_web_2026-1)<br>
   <sub>Commits enviados · <em>Pushed commits</em> · 26/11/2026</sub>
 - ⬆️ **[`main`](https://github.com/IsaacGomes260653/estudos-javascript/commit/d08ea4575ec10b039303ac582b10ee3c2f49b7a4)** · [estudos-javascript](https://github.com/IsaacGomes260653/estudos-javascript)<br>
@@ -41,10 +45,6 @@
   <sub>Commits enviados · <em>Pushed commits</em> · 23/11/2026</sub>
 - ⬆️ **[`feature/47-testes-nome-cliente`](https://github.com/IsaacGomes260653/minimercadob/commit/a7e5ae8cfe98434e2a56ce297b67d5adda6adee3)** · [minimercadob](https://github.com/IsaacGomes260653/minimercadob)<br>
   <sub>Commits enviados · <em>Pushed commits</em> · 23/11/2026</sub>
-- 🔀 **[feat: imagem de compartilhamento do site e link do site no README](https://github.com/IsaacGomes260653/iris-pet-spa/pull/6)** · [iris-pet-spa](https://github.com/IsaacGomes260653/iris-pet-spa)<br>
-  <sub>PR mesclado · <em>Merged pull request</em> · 18/11/2026</sub>
-- 🔀 **[feat: Íris no ar e perfil mais enxuto, leve e pontual](https://github.com/IsaacGomes260653/IsaacGomes260653/pull/38)** · [IsaacGomes260653](https://github.com/IsaacGomes260653/IsaacGomes260653)<br>
-  <sub>PR mesclado · <em>Merged pull request</em> · 18/11/2026</sub>
 <!-- ATIVIDADE:FIM -->
 
 </details>
