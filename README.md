@@ -29,6 +29,8 @@
 <!-- ATIVIDADE:INICIO -->
 <!-- Gerado pelo workflow atividade.yml a partir dos eventos públicos do GitHub. Não edite aqui. -->
 
+- ⬆️ **[`feature/filtro-categoria`](https://github.com/IsaacGomes260653/minimercadob/commit/cc01dbddcfacc74fa736f13240cafed5108d78b6)** · [minimercadob](https://github.com/IsaacGomes260653/minimercadob)<br>
+  <sub>Commits enviados · <em>Pushed commits</em> · 03/12/2026</sub>
 - ⬆️ **[`feature/filtro-categoria`](https://github.com/IsaacGomes260653/minimercadob/commit/6ac0a87273519f97f48d0575a420783ab28bd5a2)** · [minimercadob](https://github.com/IsaacGomes260653/minimercadob)<br>
   <sub>Commits enviados · <em>Pushed commits</em> · 01/12/2026</sub>
 - 📝 **[#1 Filtrar o catálogo por categoria](https://github.com/IsaacGomes260653/minimercadob/issues/1)** · [minimercadob](https://github.com/IsaacGomes260653/minimercadob)<br>
@@ -42,8 +44,6 @@
 - ⬆️ **[`docs/readme-portfolio`](https://github.com/IsaacGomes260653/Sistema-de-Gerenciamento-de-Tarefas/commit/4902114a2e54350c8858563a650abbcf3afaa2f8)** · [Sistema-de-Gerenciamento-de-Tarefas](https://github.com/IsaacGomes260653/Sistema-de-Gerenciamento-de-Tarefas)<br>
   <sub>Commits enviados · <em>Pushed commits</em> · 24/11/2026</sub>
 - ⬆️ **[`docs/readme-portfolio`](https://github.com/IsaacGomes260653/Album-da-copa/commit/475e5ce28807461f1bec371167ccc4f961a14bb4)** · [Album-da-copa](https://github.com/IsaacGomes260653/Album-da-copa)<br>
-  <sub>Commits enviados · <em>Pushed commits</em> · 23/11/2026</sub>
-- ⬆️ **[`feature/47-testes-nome-cliente`](https://github.com/IsaacGomes260653/minimercadob/commit/a7e5ae8cfe98434e2a56ce297b67d5adda6adee3)** · [minimercadob](https://github.com/IsaacGomes260653/minimercadob)<br>
   <sub>Commits enviados · <em>Pushed commits</em> · 23/11/2026</sub>
 <!-- ATIVIDADE:FIM -->
 
