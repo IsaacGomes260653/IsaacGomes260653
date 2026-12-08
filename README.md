@@ -29,6 +29,12 @@
 <!-- ATIVIDADE:INICIO -->
 <!-- Gerado pelo workflow atividade.yml a partir dos eventos públicos do GitHub. Não edite aqui. -->
 
+- 🔀 **[docs(readme): site original identificado, seção Testes e selo do CI](https://github.com/IsaacGomes260653/ciranda/pull/3)** · [ciranda](https://github.com/IsaacGomes260653/ciranda)<br>
+  <sub>PR mesclado · <em>Merged pull request</em> · 08/12/2026</sub>
+- 🔀 **[fix: expiração da reserva ao carregar, aviso de armazenamento, versão dos dados, testes e CI](https://github.com/IsaacGomes260653/ciranda/pull/2)** · [ciranda](https://github.com/IsaacGomes260653/ciranda)<br>
+  <sub>PR mesclado · <em>Merged pull request</em> · 08/12/2026</sub>
+- 🔀 **[docs(readme): créditos do grupo e README reorganizado](https://github.com/IsaacGomes260653/ciranda/pull/1)** · [ciranda](https://github.com/IsaacGomes260653/ciranda)<br>
+  <sub>PR mesclado · <em>Merged pull request</em> · 08/12/2026</sub>
 - ⬆️ **[`feature/filtro-categoria`](https://github.com/IsaacGomes260653/minimercadob/commit/cc01dbddcfacc74fa736f13240cafed5108d78b6)** · [minimercadob](https://github.com/IsaacGomes260653/minimercadob)<br>
   <sub>Commits enviados · <em>Pushed commits</em> · 03/12/2026</sub>
 - ⬆️ **[`feature/filtro-categoria`](https://github.com/IsaacGomes260653/minimercadob/commit/6ac0a87273519f97f48d0575a420783ab28bd5a2)** · [minimercadob](https://github.com/IsaacGomes260653/minimercadob)<br>
@@ -39,12 +45,6 @@
   <sub>Commits enviados · <em>Pushed commits</em> · 26/11/2026</sub>
 - ⬆️ **[`main`](https://github.com/IsaacGomes260653/estudos-javascript/commit/d08ea4575ec10b039303ac582b10ee3c2f49b7a4)** · [estudos-javascript](https://github.com/IsaacGomes260653/estudos-javascript)<br>
   <sub>Commits enviados · <em>Pushed commits</em> · 26/11/2026</sub>
-- ⬆️ **[`main`](https://github.com/IsaacGomes260653/estudos-javascript/commit/b111400a7530e3ff664b9bf23ac485e08a4e1d37)** · [estudos-javascript](https://github.com/IsaacGomes260653/estudos-javascript)<br>
-  <sub>Commits enviados · <em>Pushed commits</em> · 25/11/2026</sub>
-- ⬆️ **[`docs/readme-portfolio`](https://github.com/IsaacGomes260653/Sistema-de-Gerenciamento-de-Tarefas/commit/4902114a2e54350c8858563a650abbcf3afaa2f8)** · [Sistema-de-Gerenciamento-de-Tarefas](https://github.com/IsaacGomes260653/Sistema-de-Gerenciamento-de-Tarefas)<br>
-  <sub>Commits enviados · <em>Pushed commits</em> · 24/11/2026</sub>
-- ⬆️ **[`docs/readme-portfolio`](https://github.com/IsaacGomes260653/Album-da-copa/commit/475e5ce28807461f1bec371167ccc4f961a14bb4)** · [Album-da-copa](https://github.com/IsaacGomes260653/Album-da-copa)<br>
-  <sub>Commits enviados · <em>Pushed commits</em> · 23/11/2026</sub>
 <!-- ATIVIDADE:FIM -->
 
 </details>
