@@ -7,7 +7,10 @@ Lê o estudos.yml já convertido em JSON pela entrada padrão (o yq vem
 instalado nos runners do GitHub, então não precisa de pip) e troca só o
 trecho entre os marcadores ESTUDOS:INICIO e ESTUDOS:FIM do README.md, e
 os cards do campo agora entre AGORA:INICIO e AGORA:FIM (desenhados pelo
-agora.py). Campo vazio ou ausente simplesmente não aparece.
+agora.py). Entre CREDENCIAIS:INICIO e CREDENCIAIS:FIM ficam, no mesmo
+desenho, os cards do campo certificados e dos cursos em andamento (etapas
+"estudando" com um curso no 1º link do onde), e a linha das conquistas do
+GitHub (.github/conquistas.json). Campo vazio ou ausente simplesmente não aparece.
 """
 
 import datetime
@@ -26,6 +29,8 @@ INICIO = "<!-- ESTUDOS:INICIO -->"
 FIM = "<!-- ESTUDOS:FIM -->"
 AGORA_INICIO = "<!-- AGORA:INICIO -->"
 AGORA_FIM = "<!-- AGORA:FIM -->"
+CREDENCIAIS_INICIO = "<!-- CREDENCIAIS:INICIO -->"
+CREDENCIAIS_FIM = "<!-- CREDENCIAIS:FIM -->"
 
 # A ordem daqui é a ordem da legenda. O roadmap mostra só três estados
 # (✅ 🔄 ⬜): o "pausado" continua valendo, mas só entra na legenda quando
@@ -42,6 +47,8 @@ OPCIONAIS = ("pausado",)
 # (tema claro/escuro × largo/celular), trocadas pelo <picture> do README.
 PASTA = "assets/estudos"
 PASTA_AGORA = "assets/agora"
+PASTA_CREDENCIAIS = "assets/credenciais"
+CONQUISTAS = ".github/conquistas.json"  # gravado pelo conquistas.py
 RAW = "https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/"
 # O GitHub não carrega fontes externas em imagens: pilha de fontes do sistema.
 FONTE = '-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif'
@@ -554,25 +561,69 @@ def hoje_brasilia():
     return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).date()
 
 
-def agora(dados):
-    """Seção Agora · Now: um card por item, lado a lado, com as versões clara e
-    escura trocadas pelo <picture>. Devolve (bloco do README, {arquivo: svg})."""
-    itens = [{"pt": texto(i.get("pt")), "en": texto(i.get("en"))} for i in dados.get("agora") or []]
-    cards, svgs = cartoes_agora(itens)
-    arquivos = {f"{PASTA_AGORA}/card-{n}-{tema}.svg": svg for (n, tema), svg in svgs.items()}
+def secao_de_cards(itens, pasta, inicio, fim, comentario, depois=()):
+    """Um card por item, lado a lado, com as versões clara e escura trocadas
+    pelo <picture>. Devolve (bloco do README, {arquivo: svg})."""
+    itens = [{"pt": texto(i.get("pt")), "en": texto(i.get("en"))} for i in itens]
+    dados_cards, svgs = cartoes_agora(itens)
+    arquivos = {f"{pasta}/card-{n}-{tema}.svg": svg for (n, tema), svg in svgs.items()}
 
     def url(n, tema):
-        arquivo = f"{PASTA_AGORA}/card-{n}-{tema}.svg"
+        arquivo = f"{pasta}/card-{n}-{tema}.svg"
         return f"{RAW}{arquivo}?v={hashlib.sha1(arquivos[arquivo].encode()).hexdigest()[:8]}"
 
     figuras = []
-    for n, c in enumerate(cards, 1):
+    for n, c in enumerate(dados_cards, 1):
         figura = (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{url(n, "escuro")}">'
                   f'<img src="{url(n, "claro")}" width="{LARGURA_CARD}" alt="{escape(texto_alt(c))}"></picture>')
         figuras.append("  " + (f'<a href="{escape(c["link"])}">{figura}</a>' if c["link"] else figura))
     corpo = ['<p align="center">', *figuras, "</p>"] if figuras else []
-    bloco = "\n".join([AGORA_INICIO, "<!-- Gerado a partir do estudos.yml (campo agora). -->", "", *corpo, AGORA_FIM])
+    bloco = "\n".join([inicio, f"<!-- {comentario} -->", "", *corpo, *depois, fim])
     return bloco, arquivos
+
+
+def agora(dados):
+    """Seção Agora · Now."""
+    return secao_de_cards(dados.get("agora") or [], PASTA_AGORA, AGORA_INICIO, AGORA_FIM,
+                 "Gerado a partir do estudos.yml (campo agora).")
+
+
+def cursos(dados):
+    """Etapas em andamento com um curso no 1º link do onde: itens "Cursando" no formato do Agora."""
+    itens = []
+    for trilha in dados.get("trilhas") or []:
+        for e in trilha.get("etapas") or []:
+            primeiro = (e.get("onde") or [{}])[0]
+            if status(e) != "estudando" or not texto(primeiro.get("url")):
+                continue
+            (pt, en), url = lados(e.get("titulo")), texto(primeiro.get("url"))
+            casa = lados(primeiro.get("nome"))[0].split(" · ")[0]
+            feitos, total = conta(e.get("subtemas"))
+            itens.append({"pt": f"📘 Cursando **[{pt}]({url})**, {casa} · {feitos} de {total} aulas",
+                          "en": f"Taking **[{en}]({url})**, {casa} · {feitos} of {total} lessons"})
+    return itens
+
+
+def linha_conquistas(conquistas):
+    """Linha de texto com as conquistas do GitHub (nível só quando passa de 1)."""
+    if not conquistas:
+        return []
+    nomes = " · ".join(c["nome"] + (f" ×{c['nivel']}" if c.get("nivel", 1) > 1 else "") for c in conquistas)
+    link = f"https://github.com/{RAW.split('/')[3]}?tab=achievements"
+    return ['<p align="center">',
+            f'  🏅 <a href="{link}">Conquistas no GitHub · GitHub achievements</a>: {escape(nomes)}',
+            "</p>"]
+
+
+def credenciais(dados, conquistas):
+    """Seção Certificados e cursos: certificados, cursos em andamento e conquistas do
+    GitHub (menos as do campo conquistas_ocultas)."""
+    ocultas = set(dados.get("conquistas_ocultas") or [])
+    conquistas = [c for c in conquistas if c["nome"] not in ocultas]
+    return secao_de_cards([*(dados.get("certificados") or []), *cursos(dados)], PASTA_CREDENCIAIS,
+                 CREDENCIAIS_INICIO, CREDENCIAIS_FIM,
+                 "Gerado a partir do estudos.yml (campo certificados e etapas em andamento) e do conquistas.json.",
+                 [""] + linha_conquistas(conquistas) if conquistas else ())
 
 
 def substitui(readme, bloco, inicio=INICIO, fim=FIM):
@@ -726,6 +777,28 @@ def teste():
         pass
     else:
         raise AssertionError("deveria falhar sem marcadores")
+    # Certificados, cursos em andamento e conquistas.
+    trilhas = {"trilhas": [{"etapas": [
+        {"titulo": {"pt": "Lógica", "en": "Logic"}, "status": "estudando",
+         "subtemas": [{"nome": "a", "status": "concluido"}, {"nome": "b"}],
+         "onde": [{"nome": "Alura · Lógica com JS", "url": "https://alura/x"}]},
+        {"titulo": "Sem curso", "status": "estudando", "onde": [{"nome": "Livro"}]},
+        {"titulo": "Parado", "status": "pausado", "onde": [{"nome": "Alura", "url": "https://alura/y"}]}]}]}
+    assert cursos(trilhas) == [{"pt": "📘 Cursando **[Lógica](https://alura/x)**, Alura · 1 de 2 aulas",
+                                "en": "Taking **[Logic](https://alura/x)**, Alura · 1 of 2 lessons"}]
+    assert linha_conquistas([]) == []
+    linha = "\n".join(linha_conquistas([{"nome": "Pull Shark", "nivel": 2}, {"nome": "YOLO", "nivel": 1}]))
+    assert "Pull Shark ×2 · YOLO" in linha and "×1" not in linha
+    assert 'href="https://github.com/IsaacGomes260653?tab=achievements"' in linha
+    bloco, svgs = credenciais({**trilhas, "certificados": [{"pt": "🎓 Concluí o **[Curso](https://c)**, Cisco"}]},
+                              [{"nome": "YOLO", "nivel": 1}])
+    assert sorted(svgs) == sorted(f"{PASTA_CREDENCIAIS}/card-{n}-{t}.svg" for n in (1, 2) for t in TEMAS)
+    assert bloco.startswith(CREDENCIAIS_INICIO) and bloco.endswith(CREDENCIAIS_FIM)
+    assert bloco.count("<picture>") == 2 and "(Concluído) /" in bloco and "(Em curso) /" in bloco and "YOLO" in bloco
+    assert "🏅" not in credenciais({}, [])[0]  # sem conquistas, sem linha
+    sem_yolo = credenciais({"conquistas_ocultas": ["YOLO"]}, [{"nome": "YOLO"}, {"nome": "Quickdraw", "nivel": 1}])[0]
+    assert "Quickdraw" in sem_yolo and "YOLO" not in sem_yolo
+    assert "🏅" not in credenciais({"conquistas_ocultas": ["YOLO"]}, [{"nome": "YOLO"}])[0]
     print("ok")
 
 
@@ -747,6 +820,17 @@ if __name__ == "__main__":
         for velho in os.listdir(PASTA_AGORA) if os.path.isdir(PASTA_AGORA) else []:
             if f"{PASTA_AGORA}/{velho}" not in cards:
                 os.remove(f"{PASTA_AGORA}/{velho}")
+        svgs.update(cards)
+    if CREDENCIAIS_INICIO in readme:
+        conquistas = []
+        if os.path.exists(CONQUISTAS):
+            with open(CONQUISTAS, encoding="utf-8") as f:
+                conquistas = json.load(f)
+        bloco, cards = credenciais(dados, conquistas)
+        novo = substitui(novo, bloco, CREDENCIAIS_INICIO, CREDENCIAIS_FIM)
+        for velho in os.listdir(PASTA_CREDENCIAIS) if os.path.isdir(PASTA_CREDENCIAIS) else []:
+            if f"{PASTA_CREDENCIAIS}/{velho}" not in cards:
+                os.remove(f"{PASTA_CREDENCIAIS}/{velho}")
         svgs.update(cards)
     # Trilha que deixou de ter imagem (ou mudou de id) leva as imagens velhas junto.
     for velho in os.listdir(PASTA) if os.path.isdir(PASTA) else []:

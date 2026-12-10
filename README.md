@@ -52,8 +52,8 @@
 <!-- Frase digitando gerada pelo enfeites.py (Mona Sans, cores do brand/tokens.json). -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/digitando-escuro.svg?v=1">
-    <img alt="Troquei planilhas de obra por um app offline / Swapped job-site sheets for an offline app · Estudando JavaScript, base para o Dart / Studying JavaScript as groundwork for Dart" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/digitando-claro.svg?v=1">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/digitando-escuro.svg?v=2">
+    <img alt="Estagiário de Flutter na ília / Flutter intern at ília · CI/CD com GitHub Actions nos meus projetos / CI/CD with GitHub Actions in my projects · Projetos web do banco de dados à interface / Web projects from the database to the interface" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/digitando-claro.svg?v=2">
   </picture>
 </p>
 
@@ -73,7 +73,7 @@
   <a href="#projetos">Projetos&nbsp;/&nbsp;Projects</a> ·
   <a href="#roadmap">Roadmap</a> ·
   <a href="#tech-stack">Stack</a> ·
-  <a href="#certificados">Certificados&nbsp;/&nbsp;Certificates</a> ·
+  <a href="#certificados">Certificados e cursos&nbsp;/&nbsp;Certificates and courses</a> ·
   <a href="#stats">Stats</a> ·
   <a href="#fun-corner">Fun&nbsp;corner</a> ·
   <a href="#contato">Contato&nbsp;/&nbsp;Contact</a>
@@ -837,32 +837,35 @@ Java com orientação a objetos e Ruby, como linguagens de apoio.<br>
 <a id="tech-stack"></a>
 ### 🛠️ Tecnologias · Tech stack
 
-<p align="center"><b>Uso / I use</b></p>
-
+<!-- Gerada pelo tecnologias.py (ícones do Simple Icons em dourado, cores do brand/tokens.json),
+     com os grupos Uso, Já usei em projetos e Estudo pausado. Para mudar a lista, edite GRUPOS no script. -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Cdart%2Cphp%2Cjava%2Ccpp%2Chtml%2Ccss%2Cflask%2Cnextjs%2Cflutter%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=8">
-    <img alt="Python, JavaScript, TypeScript, Dart, PHP, Java, C++, HTML, CSS, Flask, Next.js, Flutter, MySQL, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=python,js,ts,dart,php,java,cpp,html,css,flask,nextjs,flutter,mysql,git,github,vscode&theme=light&perline=8">
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-celular-escuro.svg?v=1">
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-celular-claro.svg?v=1">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-escuro.svg?v=1">
+    <img alt="Tecnologias. Uso: Dart, Flutter, JavaScript, Git, GitHub Actions; Já usei em projetos: Python, TypeScript, PHP, Java, C, HTML, CSS, React, Next.js, Tailwind CSS, Three.js, GSAP, Flask, NestJS, Prisma, MySQL, GitHub, Docker, Trivy, Render, Pytest, VS Code; Estudo pausado: Databricks / Tech stack. I use: Dart, Flutter, JavaScript, Git, GitHub Actions; Used in projects: Python, TypeScript, PHP, Java, C, HTML, CSS, React, Next.js, Tailwind CSS, Three.js, GSAP, Flask, NestJS, Prisma, MySQL, GitHub, Docker, Trivy, Render, Pytest, VS Code; Paused studies: Databricks" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-claro.svg?v=1">
   </picture>
-</p>
-
-<p align="center"><b>Estudo pausado / Paused studies</b></p>
-
-<p align="center">
-  <img alt="Databricks: estudo pausado / Databricks: studies paused" src="https://img.shields.io/badge/Databricks-pausado_%2F_paused-122039?style=flat-square&logo=databricks&logoColor=white&labelColor=0b1324">
 </p>
 
 <p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt=""></picture></p>
 
 <a id="certificados"></a>
-### 🎓 Certificados · Certificates
+### 🎓 Certificados e cursos · Certificates and courses
+
+<!-- CREDENCIAIS:INICIO -->
+<!-- Gerado a partir do estudos.yml (campo certificados e etapas em andamento) e do conquistas.json. -->
 
 <p align="center">
-  <a href="https://www.netacad.com/courses/networking-essentials"><img alt="Cisco Networking Academy: Networking Essentials" src="https://img.shields.io/badge/Cisco_NetAcad-Networking_Essentials-122039?style=for-the-badge&logo=cisco&logoColor=e8b84a&labelColor=0b1324"></a>
-  <a href="https://www.netacad.com/courses/introduction-to-modern-ai"><img alt="Cisco Networking Academy: Introduction to Modern AI" src="https://img.shields.io/badge/Cisco_NetAcad-Introduction_to_Modern_AI-122039?style=for-the-badge&logo=cisco&logoColor=e8b84a&labelColor=0b1324"></a>
-  <!-- Próximo certificado: copie uma das linhas acima, troque o texto do
-       badge (Emissor-Nome_do_curso, com _ no lugar de espaço) e o link. -->
+  <a href="https://www.netacad.com/courses/networking-essentials"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-1-escuro.svg?v=e86e90e4"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-1-claro.svg?v=47d797f0" width="264" alt="Concluí Networking Essentials: Cisco Networking Academy (Concluído) / Completed Networking Essentials: Cisco Networking Academy (Completed)"></picture></a>
+  <a href="https://www.netacad.com/courses/introduction-to-modern-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-2-escuro.svg?v=77fa891a"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-2-claro.svg?v=12510e56" width="264" alt="Concluí Introdução à IA Moderna: Cisco Networking Academy (Concluído) / Completed Introduction to Modern AI: Cisco Networking Academy (Completed)"></picture></a>
+  <a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-3-escuro.svg?v=820d1f1f"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-3-claro.svg?v=24ffe1f7" width="264" alt="Cursando Lógica de programação com JavaScript: Alura · 1 de 5 aulas (Em curso) / Taking Programming logic with JavaScript: Alura · 1 of 5 lessons (In progress)"></picture></a>
 </p>
+
+<p align="center">
+  🏅 <a href="https://github.com/IsaacGomes260653?tab=achievements">Conquistas no GitHub · GitHub achievements</a>: Pull Shark ×2 · Quickdraw
+</p>
+<!-- CREDENCIAIS:FIM -->
 
 <p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt=""></picture></p>
 
