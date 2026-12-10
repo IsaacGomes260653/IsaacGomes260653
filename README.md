@@ -29,6 +29,10 @@
 <!-- ATIVIDADE:INICIO -->
 <!-- Gerado pelo workflow atividade.yml a partir dos eventos públicos do GitHub. Não edite aqui. -->
 
+- 🔀 **[docs(readme): README no padrão dos outros repositórios](https://github.com/IsaacGomes260653/ciranda/pull/4)** · [ciranda](https://github.com/IsaacGomes260653/ciranda)<br>
+  <sub>PR mesclado · <em>Merged pull request</em> · 09/12/2026</sub>
+- 🔀 **[docs(readme): identifica a disciplina no banner](https://github.com/IsaacGomes260653/ceub_projeto_seminario_web_2026-1/pull/2)** · [ceub\_projeto\_seminario\_web\_2026-1](https://github.com/IsaacGomes260653/ceub_projeto_seminario_web_2026-1)<br>
+  <sub>PR mesclado · <em>Merged pull request</em> · 09/12/2026</sub>
 - 🔀 **[docs(readme): site original identificado, seção Testes e selo do CI](https://github.com/IsaacGomes260653/ciranda/pull/3)** · [ciranda](https://github.com/IsaacGomes260653/ciranda)<br>
   <sub>PR mesclado · <em>Merged pull request</em> · 08/12/2026</sub>
 - 🔀 **[fix: expiração da reserva ao carregar, aviso de armazenamento, versão dos dados, testes e CI](https://github.com/IsaacGomes260653/ciranda/pull/2)** · [ciranda](https://github.com/IsaacGomes260653/ciranda)<br>
@@ -41,10 +45,6 @@
   <sub>Commits enviados · <em>Pushed commits</em> · 01/12/2026</sub>
 - 📝 **[#1 Filtrar o catálogo por categoria](https://github.com/IsaacGomes260653/minimercadob/issues/1)** · [minimercadob](https://github.com/IsaacGomes260653/minimercadob)<br>
   <sub>Issue aberta · <em>Opened issue</em> · 01/12/2026</sub>
-- ⬆️ **[`main`](https://github.com/IsaacGomes260653/ceub_projeto_seminario_web_2026-1/commit/204b8bdcd3010686a3ab6e4478669fbe25abeba4)** · [ceub\_projeto\_seminario\_web\_2026-1](https://github.com/IsaacGomes260653/ceub_projeto_seminario_web_2026-1)<br>
-  <sub>Commits enviados · <em>Pushed commits</em> · 26/11/2026</sub>
-- ⬆️ **[`main`](https://github.com/IsaacGomes260653/estudos-javascript/commit/d08ea4575ec10b039303ac582b10ee3c2f49b7a4)** · [estudos-javascript](https://github.com/IsaacGomes260653/estudos-javascript)<br>
-  <sub>Commits enviados · <em>Pushed commits</em> · 26/11/2026</sub>
 <!-- ATIVIDADE:FIM -->
 
 </details>
