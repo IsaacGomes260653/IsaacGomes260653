@@ -8,10 +8,12 @@ mesmas funções dos cards do Agora, porque o GitHub não carrega fontes em imag
   A animação é SMIL (vale dentro de <img> em todos os navegadores); com
   prefers-reduced-motion, a camada animada some e fica só a 1ª frase, parada.
 - divisoria-{tema}.svg: fio dourado com o redemoinho e a estrela da Noite
-  Estrelada no centro; uma onda de brilho sai do redemoinho e as estrelas
-  piscam. Só transform e opacity; com prefers-reduced-motion, tudo para.
+  Estrelada no centro e estrelas paradas; o único movimento é uma onda de
+  brilho que sai do redemoinho. Só transform e opacity; com
+  prefers-reduced-motion, a onda para.
+  Sai em duas larguras: desktop e celular (divisoria-celular-{tema}.svg).
 
-    python3 .github/scripts/enfeites.py          gera os 4 arquivos
+    python3 .github/scripts/enfeites.py          gera os 6 arquivos
     python3 .github/scripts/enfeites.py --teste  autoteste
 """
 
@@ -38,7 +40,7 @@ FRASES = [
 # ---------------------------------------------------------------- frase digitando
 
 ALTURA, TAM, PESO = 44, 22, 450
-LETRA, PAUSA, VAZIO = 0.055, 1.8, 0.4  # segundos por letra, com a frase inteira e com a linha vazia
+LETRA, PAUSA, VAZIO = 0.055, 3.0, 0.4  # segundos por letra, com a frase inteira (tempo de ler) e com a linha vazia
 BASE = ALTURA / 2 + TAM * 0.35
 # Só a largura da frase mais longa (mais o cursor): no celular, a imagem encolhe menos.
 LARGURA = round(max(mede(f, TAM, PESO) for f in FRASES)) + 24
@@ -54,11 +56,10 @@ def avancos(frase):
 
 
 def roteiro(frases):
-    """(duração do ciclo, [(início, [fins das letras], x inicial)] por frase)."""
+    """(duração do ciclo, [(início, [fins das letras])] por frase)."""
     t, saida = 0.0, []
     for f in frases:
-        xs = avancos(f)
-        saida.append((t, xs, round((LARGURA - xs[-1]) / 2, 1)))
+        saida.append((t, avancos(f)))
         t += len(f) * LETRA + PAUSA + VAZIO
     return round(t, 3), saida
 
@@ -69,27 +70,34 @@ def tempos(pares, total):
     return kt, ";".join(str(v) for _, v in pares)
 
 
+def centro(w):
+    return round((LARGURA - w) / 2, 1)
+
+
 def digitando(tema):
     T = TEMAS[tema]
     cor, usados = T["ouro"], {}
     total, frases = roteiro(FRASES)
     camadas, cursor = [], []
-    for i, (frase, (ini, xs, x0)) in enumerate(zip(FRASES, frases)):
-        texto = escreve(frase, x0, BASE, TAM, PESO, cor, usados)
-        # A máscara abre até o fim da letra j no tempo ini + j·LETRA e fecha depois da pausa.
-        pares = [(0, 0), *((ini + j * LETRA, w + 1) for j, w in enumerate(xs, 1)),
-                 (ini + len(xs) * LETRA + PAUSA, 0)]
-        kt, vals = tempos(pares, total)
+    for i, (frase, (ini, xs)) in enumerate(zip(FRASES, frases)):
+        texto = escreve(frase, 0, BASE, TAM, PESO, cor, usados)
+        # Letra j no tempo ini + j·LETRA: a máscara abre até o fim dela e o trecho digitado
+        # fica sempre centralizado, como as linhas do README. Depois da pausa, a máscara fecha.
+        passos = [(ini + j * LETRA, w) for j, w in enumerate(xs, 1)]
+        mascara = [(0, 0), *((t, w + 1) for t, w in passos), (ini + len(xs) * LETRA + PAUSA, 0)]
+        desloca = [(0, f"{centro(0)} 0"), *((t, f"{centro(w)} 0") for t, w in passos)]
+        (km, vm), (kd, vd) = tempos(mascara, total), tempos(desloca, total)
         camadas.append(
-            f'<clipPath id="m{i}"><rect x="{x0 - 1}" y="0" width="0" height="{ALTURA}">'
+            f'<clipPath id="m{i}"><rect x="-1" y="0" width="0" height="{ALTURA}">'
             f'<animate attributeName="width" dur="{total}s" repeatCount="indefinite" calcMode="discrete"'
-            f' keyTimes="{kt}" values="{vals}"/></rect></clipPath>'
-            f'<g clip-path="url(#m{i})">{texto}</g>'
+            f' keyTimes="{km}" values="{vm}"/></rect></clipPath>'
+            f'<g clip-path="url(#m{i})"><animateTransform attributeName="transform" type="translate" dur="{total}s"'
+            f' repeatCount="indefinite" calcMode="discrete" keyTimes="{kd}" values="{vd}"/>{texto}</g>'
         )
-        cursor += [(ini + j * LETRA, round(x0 + w + 2, 1)) for j, w in enumerate([0, *xs])]
+        cursor += [(ini + j * LETRA, round((LARGURA + w) / 2 + 2, 1)) for j, w in enumerate([0, *xs])]
     kt, vals = tempos(cursor, total)
     vals = ";".join(f"{v} 0" for v in vals.split(";"))
-    parada = escreve(FRASES[0], frases[0][2], BASE, TAM, PESO, cor, usados)
+    parada = escreve(FRASES[0], centro(frases[0][1][-1]), BASE, TAM, PESO, cor, usados)
     alt = " · ".join(FRASES)
     defs = "".join(f'<path id="{n}" d="{d}"/>' for n, d in usados.items())
     css = (".parado{display:none}"
@@ -108,18 +116,21 @@ def digitando(tema):
 
 # ---------------------------------------------------------------- divisória
 
-DL, DA = 820, 28  # a largura do painel de estatísticas
-CX, CY = DL / 2, DA / 2
-ESTRELAS = ((-268, -5, 0.0), (-150, 4, 1.7), (172, -4, 0.9), (290, 5, 2.6))  # dx, dy, atraso (s)
+# Desktop na largura do painel de estatísticas; no celular, mais estreita, para o
+# redemoinho não virar um borrão quando a imagem encolhe até a tela.
+LARGURAS = {"": 820, "-celular": 480}
+DA = 28
+CY = DA / 2
+ESTRELAS = ((-0.327, -5), (-0.183, 4), (0.21, -4), (0.354, 5))  # posição (fração da largura) e altura
 
 
-def espiral(voltas, r0, passo, giro=0.0):
+def espiral(cx, voltas, r0, passo, giro=0.0):
     """Redemoinho: espiral de Arquimedes como polilinha, a partir do centro."""
     pontos, n = [], int(voltas * 36)
     for k in range(n + 1):
         a = k / 36 * 2 * math.pi
         r = r0 + passo * a
-        pontos.append(f"{CX + r * math.cos(a + giro):.1f} {CY + r * math.sin(a + giro):.1f}")
+        pontos.append(f"{cx + r * math.cos(a + giro):.1f} {CY + r * math.sin(a + giro):.1f}")
     return "M" + "L".join(pontos)
 
 
@@ -130,28 +141,27 @@ def estrela(x, y, r):
             f"Q{x - q:g} {y + q:g} {x - r:g} {y:g}Q{x - q:g} {y - q:g} {x:g} {y - r:g}Z")
 
 
-def divisoria(tema):
+def divisoria(tema, dl=820):
+    """Estrelas e redemoinho parados; o único movimento é a onda de brilho que sai do centro."""
     T = TEMAS[tema]
     escuro = tema == "escuro"
+    cx = dl / 2
     ouro = T["ouro_forma"] if escuro else T["ouro"]
     arco, traco = (NOITE["cobalto"], NOITE["brilho"]) if escuro else (NOITE["ultramar"], NOITE["cobalto"])
     luz = NOITE["estrela"] if escuro else T["ouro_forma"]
+    miuda = NOITE["estrela"] if escuro else T["ouro"]  # no claro, o dourado claro sumia no branco
     brilho = NOITE["brilho"] if escuro else T["ouro_forma"]
-    vao = 22  # espaço do redemoinho no meio do fio
+    vao, onda = 22, 70
+    percurso = cx - vao - onda
     css = (
-        ".tw{transform-box:fill-box;transform-origin:center;animation:tw 4.8s ease-in-out infinite}"
-        "@keyframes tw{0%,100%{opacity:.35;transform:scale(.7)}50%{opacity:1;transform:scale(1)}}"
         ".onda{animation:onda 9s cubic-bezier(.45,0,.25,1) infinite;opacity:0}"
         f"@keyframes onda{{0%{{transform:translateX(0);opacity:0}}8%{{opacity:1}}"
-        f"45%{{transform:translateX({CX - vao - 70:.0f}px);opacity:0}}100%{{transform:translateX({CX - vao - 70:.0f}px);opacity:0}}}}"
-        "@media (prefers-reduced-motion:reduce){.tw,.onda{animation:none}.vivo{display:none}}"
+        f"45%{{transform:translateX({percurso:.0f}px);opacity:0}}100%{{transform:translateX({percurso:.0f}px);opacity:0}}}}"
+        "@media (prefers-reduced-motion:reduce){.onda{animation:none}.vivo{display:none}}"
     )
-    estrelas = "".join(
-        f'<path class="tw" style="animation-delay:{d}s" d="{estrela(CX + dx, CY + dy, 3)}" fill="{luz}"/>'
-        for dx, dy, d in ESTRELAS
-    )
+    estrelas = "".join(f'<path d="{estrela(cx + f * dl, CY + dy, 2.6)}" fill="{miuda}"/>' for f, dy in ESTRELAS)
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{DL}" height="{DA}" viewBox="0 0 {DL} {DA}" role="img"'
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{dl}" height="{DA}" viewBox="0 0 {dl} {DA}" role="img"'
         f' aria-label="Divisória / Divider"><title>Divisória / Divider</title><style>{css}</style><defs>'
         f'<linearGradient id="fe" x1="0" x2="1"><stop offset="0" stop-color="{ouro}" stop-opacity="0"/>'
         f'<stop offset="1" stop-color="{ouro}" stop-opacity=".6"/></linearGradient>'
@@ -160,31 +170,32 @@ def divisoria(tema):
         f'<linearGradient id="br"><stop offset="0" stop-color="{brilho}" stop-opacity="0"/>'
         f'<stop offset=".5" stop-color="{brilho}"/><stop offset="1" stop-color="{brilho}" stop-opacity="0"/></linearGradient>'
         f'</defs>'
-        f'<rect x="0" y="{CY - .5}" width="{CX - vao}" height="1" fill="url(#fe)"/>'
-        f'<rect x="{CX + vao}" y="{CY - .5}" width="{CX - vao}" height="1" fill="url(#fd)"/>'
-        f'<g class="vivo"><rect class="onda" x="{CX + vao}" y="{CY - 1}" width="70" height="2" fill="url(#br)"/>'
-        f'<g transform="matrix(-1 0 0 1 {DL} 0)"><rect class="onda" x="{CX + vao}" y="{CY - 1}" width="70" height="2"'
+        f'<rect x="0" y="{CY - .5}" width="{cx - vao}" height="1" fill="url(#fe)"/>'
+        f'<rect x="{cx + vao}" y="{CY - .5}" width="{cx - vao}" height="1" fill="url(#fd)"/>'
+        f'<g class="vivo"><rect class="onda" x="{cx + vao}" y="{CY - 1}" width="{onda}" height="2" fill="url(#br)"/>'
+        f'<g transform="matrix(-1 0 0 1 {dl} 0)"><rect class="onda" x="{cx + vao}" y="{CY - 1}" width="{onda}" height="2"'
         f' fill="url(#br)"/></g></g>'
-        f'<path d="{espiral(1.6, 1.2, 1.15)}" fill="none" stroke="{arco}" stroke-width="1.6" stroke-linecap="round"/>'
-        f'<path d="{espiral(1.1, 1.2, 1.15, math.pi)}" fill="none" stroke="{traco}" stroke-width="1.1"'
+        f'<path d="{espiral(cx, 1.6, 1.2, 1.15)}" fill="none" stroke="{arco}" stroke-width="1.6" stroke-linecap="round"/>'
+        f'<path d="{espiral(cx, 1.1, 1.2, 1.15, math.pi)}" fill="none" stroke="{traco}" stroke-width="1.1"'
         f' stroke-linecap="round"/>'
-        f'<path d="{estrela(CX + 16, CY - 8, 3.4)}" fill="{luz}"/>{estrelas}</svg>\n'
+        f'<path d="{estrela(cx + 16, CY - 8, 3.4)}" fill="{luz}"/>{estrelas}</svg>\n'
     )
 
 
 # ---------------------------------------------------------------- saída e autoteste
 
 def arquivos():
-    return {f"{nome}-{tema}.svg": gera(tema) for nome, gera in (("digitando", digitando), ("divisoria", divisoria))
-            for tema in TEMAS}
+    saida = {f"digitando-{tema}.svg": digitando(tema) for tema in TEMAS}
+    saida.update({f"divisoria{tam}-{tema}.svg": divisoria(tema, dl) for tam, dl in LARGURAS.items() for tema in TEMAS})
+    return saida
 
 
 def teste():
     total, frases = roteiro(FRASES)
-    assert all(xs[-1] <= LARGURA - 20 for _, xs, _ in frases), "frase larga demais"
+    assert all(xs[-1] <= LARGURA - 20 for _, xs in frases), "frase larga demais"
     assert total == round(sum(len(f) * LETRA + PAUSA + VAZIO for f in FRASES), 3)
     svgs = arquivos()
-    assert sorted(svgs) == sorted(f"{n}-{t}.svg" for n in ("digitando", "divisoria") for t in TEMAS)
+    assert sorted(svgs) == sorted(f"{n}-{t}.svg" for n in ("digitando", "divisoria", "divisoria-celular") for t in TEMAS)
     for nome, svg in svgs.items():
         raiz = ElementTree.fromstring(svg)
         ids = {e.get("id") for e in raiz.iter() if e.get("id")}
