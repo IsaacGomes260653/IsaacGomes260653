@@ -100,10 +100,10 @@ Native Portuguese · advanced English (Casa Thomas Jefferson).</em>
      Para mudar as etapas, edite ETAPAS no script. -->
 <p align="center">
   <picture>
-    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/trajetoria/trajetoria-celular-escuro.svg?v=2">
-    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/trajetoria/trajetoria-celular-claro.svg?v=2">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/trajetoria/trajetoria-escuro.svg?v=2">
-    <img alt="Trajetória: GONAR Engenharia Civil (2026): Criei o RanchoControl → UniCEUB (Em curso): Ciência da Computação → ília (agora): Estagiário de Flutter / Path: GONAR Engenharia Civil (2026): Built RanchoControl → UniCEUB (In progress): Computer Science → ília (now): Flutter intern" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/trajetoria/trajetoria-claro.svg?v=2">
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/trajetoria/trajetoria-celular-escuro.svg?v=3">
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/trajetoria/trajetoria-celular-claro.svg?v=3">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/trajetoria/trajetoria-escuro.svg?v=3">
+    <img alt="Trajetória: GONAR Engenharia Civil (2026): Criei o RanchoControl → UniCEUB (Em curso): Ciência da Computação → ília (Desde out/2026): Estagiário de Flutter / Path: GONAR Engenharia Civil (2026): Built RanchoControl → UniCEUB (In progress): Computer Science → ília (Since Oct 2026): Flutter intern" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/trajetoria/trajetoria-claro.svg?v=3">
   </picture>
 </p>
 

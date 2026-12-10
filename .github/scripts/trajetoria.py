@@ -27,7 +27,7 @@ ETAPAS = [
     ("capacete", ("2026", "2026"), "GONAR Engenharia Civil", ("Criei o RanchoControl", "Built RanchoControl"), False),
     ("capelo", ("Em curso", "In progress"), "UniCEUB",
      ("Ciência da Computação", "Computer Science"), False),
-    ("maleta", ("Agora", "Now"), "ília", ("Estagiário de Flutter", "Flutter intern"), True),
+    ("maleta", ("Desde out/2026", "Since Oct 2026"), "ília", ("Estagiário de Flutter", "Flutter intern"), True),
 ]
 
 AZ, ICO = 44, 24  # azulejo e ícone
@@ -132,8 +132,8 @@ def desenha(tema, sufixo):
 
 def alt():
     """Texto alternativo do README, em português e inglês."""
-    pt = " → ".join(f"{lugar} ({q_pt.lower() if a else q_pt}): {f_pt}" for _, (q_pt, _), lugar, (f_pt, _), a in ETAPAS)
-    en = " → ".join(f"{lugar} ({q_en.lower() if a else q_en}): {f_en}" for _, (_, q_en), lugar, (_, f_en), a in ETAPAS)
+    pt = " → ".join(f"{lugar} ({q_pt}): {f_pt}" for _, (q_pt, _), lugar, (f_pt, _), _ in ETAPAS)
+    en = " → ".join(f"{lugar} ({q_en}): {f_en}" for _, (_, q_en), lugar, (_, f_en), _ in ETAPAS)
     return f"Trajetória: {pt} / Path: {en}"
 
 
@@ -157,7 +157,7 @@ def teste():
     for largura in (col, LAYOUTS["-celular"] - RECUO):
         for e in ETAPAS:
             assert largura_do_texto(e, largura) <= largura, (e[2], largura)
-    assert "GONAR Engenharia Civil (2026): Criei o RanchoControl" in alt() and "ília (now): Flutter intern" in alt()
+    assert "GONAR Engenharia Civil (2026): Criei o RanchoControl" in alt() and "ília (Since Oct 2026): Flutter intern" in alt()
     print("trajetoria: ok")
 
 
