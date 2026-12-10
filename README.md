@@ -837,23 +837,15 @@ Java com orientação a objetos e Ruby, como linguagens de apoio.<br>
 <a id="tech-stack"></a>
 ### 🛠️ Tecnologias · Tech stack
 
-<p align="center"><b>Uso / I use</b></p>
-
-<!-- Gerada pelo tecnologias.py (ícones do Simple Icons em dourado, cores do brand/tokens.json).
-     Para mudar a lista, edite GRUPOS no script. -->
+<!-- Gerada pelo tecnologias.py (ícones do Simple Icons em dourado, cores do brand/tokens.json),
+     com os grupos Uso, Já usei em projetos e Estudo pausado. Para mudar a lista, edite GRUPOS no script. -->
 <p align="center">
   <picture>
     <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-celular-escuro.svg?v=1">
     <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-celular-claro.svg?v=1">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-escuro.svg?v=1">
-    <img alt="Tecnologias. Linguagens: Python, JavaScript, TypeScript, Dart, PHP, Java, C, HTML, CSS; Front-end e mobile: React, Next.js, Tailwind CSS, Three.js, GSAP, Flutter; Back-end e dados: Flask, NestJS, Prisma, MySQL; DevOps e ferramentas: Git, GitHub, GitHub Actions, Docker, Trivy, Render, Pytest, VS Code / Tech stack. Languages: Python, JavaScript, TypeScript, Dart, PHP, Java, C, HTML, CSS; Front end and mobile: React, Next.js, Tailwind CSS, Three.js, GSAP, Flutter; Back end and data: Flask, NestJS, Prisma, MySQL; DevOps and tools: Git, GitHub, GitHub Actions, Docker, Trivy, Render, Pytest, VS Code" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-claro.svg?v=1">
+    <img alt="Tecnologias. Uso: Dart, Flutter, JavaScript, Git, GitHub Actions; Já usei em projetos: Python, TypeScript, PHP, Java, C, HTML, CSS, React, Next.js, Tailwind CSS, Three.js, GSAP, Flask, NestJS, Prisma, MySQL, GitHub, Docker, Trivy, Render, Pytest, VS Code; Estudo pausado: Databricks / Tech stack. I use: Dart, Flutter, JavaScript, Git, GitHub Actions; Used in projects: Python, TypeScript, PHP, Java, C, HTML, CSS, React, Next.js, Tailwind CSS, Three.js, GSAP, Flask, NestJS, Prisma, MySQL, GitHub, Docker, Trivy, Render, Pytest, VS Code; Paused studies: Databricks" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-claro.svg?v=1">
   </picture>
-</p>
-
-<p align="center"><b>Estudo pausado / Paused studies</b></p>
-
-<p align="center">
-  <img alt="Databricks: estudo pausado / Databricks: studies paused" src="https://img.shields.io/badge/Databricks-pausado_%2F_paused-122039?style=flat-square&logo=databricks&logoColor=white&labelColor=0b1324">
 </p>
 
 <p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt="Divisória / Divider"></picture></p>
