@@ -185,22 +185,19 @@ Meus estudos de Dart rumo ao Flutter: um arquivo por assunto, com casos curtos e
 <!-- ESTUDOS:INICIO -->
 <!-- Gerado a partir do estudos.yml pelo workflow painel-estudos.yml. Não edite aqui: edite o estudos.yml. -->
 
-✅ Concluído / Done · 🔄 Em andamento / In progress · ⬜ Pendente / To do
+✅ Concluído / Done · 🔄 Em andamento / In progress · ⬜ Pendente / To do · ⏸️ Pausado / Paused
 
 <picture>
-  <source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/estudos/flutter-celular-escuro.svg?v=43ba6b7a">
-  <source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/estudos/flutter-celular-claro.svg?v=46725e37">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/estudos/flutter-escuro.svg?v=093d2f57">
-  <img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/estudos/flutter-claro.svg?v=89e491b1" alt="Rumo ao Flutter · Road to Flutter. 1 Lógica: em andamento, 5 de 47 subtemas; 2 POO: pendente, 0 de 27 subtemas; 3 Assíncrono: pendente, 0 de 15 subtemas; 4 Projeto: pendente, 0 de 10 subtemas; 5 Flutter: pendente, 0 de 28 subtemas. / 1 Logic: in progress, 5 of 47 subtopics; 2 OOP: to do, 0 of 27 subtopics; 3 Async: to do, 0 of 15 subtopics; 4 Project: to do, 0 of 10 subtopics; 5 Flutter: to do, 0 of 28 subtopics.">
+  <source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/estudos/flutter-celular-escuro.svg?v=e49c91cc">
+  <source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/estudos/flutter-celular-claro.svg?v=8109da20">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/estudos/flutter-escuro.svg?v=9bebbd1b">
+  <img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/estudos/flutter-claro.svg?v=c4787f9f" alt="Rumo ao Flutter · Road to Flutter. 1 Lógica: pausado, 5 de 47 subtemas; 2 POO: pendente, 0 de 27 subtemas; 3 Assíncrono: pendente, 0 de 15 subtemas; 4 Projeto: pendente, 0 de 10 subtemas; 5 Flutter: pendente, 0 de 28 subtemas. / 1 Logic: paused, 5 of 47 subtopics; 2 OOP: to do, 0 of 27 subtopics; 3 Async: to do, 0 of 15 subtopics; 4 Project: to do, 0 of 10 subtopics; 5 Flutter: to do, 0 of 28 subtopics.">
 </picture>
-
-📍 **Agora / Now:** [`final` × `const` (canonicalização)](https://dart.dev/language/variables#final-and-const) · Variáveis e tipos · etapa 1<br>
-<em>`final` × `const` (canonicalization) · Variables and types · stage 1</em>
 
 <sub>✏️ <a href="https://github.com/IsaacGomes260653/IsaacGomes260653/issues/14">Atualizar progresso · Update progress</a></sub>
 
-<details open>
-<summary><b>1 · Lógica e sintaxe · Logic and syntax</b> — 🔄 Em andamento / In progress · 5/47 ✅</summary>
+<details>
+<summary><b>1 · Lógica e sintaxe · Logic and syntax</b> — ⏸️ Pausado / Paused · 5/47 ✅</summary>
 
 Como o Dart funciona por dentro, variáveis e tipos, operadores, controle de fluxo, funções, coleções, os recursos do Dart 3, erros, ferramentas e testes desde o começo.<br>
 <em>How Dart works under the hood, variables and types, operators, control flow, functions, collections, Dart 3 features, errors, tooling, and tests from day one.</em>

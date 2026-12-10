@@ -20,7 +20,7 @@ trilhas:
     etapas:
       - numero: 1
         titulo: { pt: "Lógica e sintaxe", en: "Logic and syntax" }
-        status: estudando
+        status: pausado
         conteudo:
           pt: "Como o Dart funciona por dentro, variáveis e tipos, operadores, controle de fluxo, funções, coleções, os recursos do Dart 3, erros, ferramentas e testes desde o começo."
           en: "How Dart works under the hood, variables and types, operators, control flow, functions, collections, Dart 3 features, errors, tooling, and tests from day one."
