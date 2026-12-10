@@ -17,9 +17,9 @@
 <!-- Gerado a partir do estudos.yml (campo agora). -->
 
 <p align="center">
-  <a href="https://ilia.digital"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/agora/card-1-escuro.svg?v=8c012379"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/agora/card-1-claro.svg?v=ded20641" width="264" alt="Estagiário na ília: Conciliado com a graduação (Agora) / Intern at ília: Alongside my degree (Now)"></picture></a>
-  <a href="https://isaacgomes260653.github.io/iris-pet-spa/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/agora/card-2-escuro.svg?v=fef199f6"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/agora/card-2-claro.svg?v=cb595728" width="264" alt="Construí o Íris Pet Spa: Site imersivo em Next.js e WebGL (No ar) / Built Íris Pet Spa: Immersive Next.js and WebGL site (Live)"></picture></a>
-  <a href="https://github.com/IsaacGomes260653/estudos-dart"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/agora/card-3-escuro.svg?v=b11797c8"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/agora/card-3-claro.svg?v=9f3ea0b7" width="264" alt="Estudando Dart rumo ao Flutter: Na Alura e na documentação oficial (Estudando) / Studying Dart on the road to Flutter: On Alura and the official docs (Studying)"></picture></a>
+  <a href="https://ilia.digital"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/agora/card-1-escuro.svg?v=5271b7d6"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/agora/card-1-claro.svg?v=a17be038" width="264" alt="Estagiário na ília: Conciliado com a graduação (Agora) / Intern at ília: Alongside my degree (Now)"></picture></a>
+  <a href="https://github.com/IsaacGomes260653/ciranda"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/agora/card-2-escuro.svg?v=543e6e04"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/agora/card-2-claro.svg?v=375110cf" width="264" alt="Construí o Ciranda: Brechó online feito em grupo · Análise e Projeto de Sistemas (No ar) / Built Ciranda: Group-built online thrift store · Systems Analysis and Design (Live)"></picture></a>
+  <a href="https://github.com/IsaacGomes260653/estudos-javascript"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/agora/card-3-escuro.svg?v=7befe608"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/agora/card-3-claro.svg?v=219b43d2" width="264" alt="Estudando JavaScript: Lógica de programação na Alura, base para o Dart e o Flutter (Estudando) / Studying JavaScript: Programming logic on Alura, groundwork for Dart and Flutter (Studying)"></picture></a>
 </p>
 <!-- AGORA:FIM -->
 
@@ -51,8 +51,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=E8B84A&center=true&vCenter=true&width=620&lines=Troquei+planilhas+de+obra+por+um+app+offline;Swapped+job-site+sheets+for+an+offline+app;Estudando+Dart+rumo+ao+Flutter;Studying+Dart+on+the+road+to+Flutter">
-    <img alt="Troquei planilhas de obra por um app offline / Swapped job-site sheets for an offline app · Estudando Dart rumo ao Flutter / Studying Dart on the road to Flutter" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=8A6210&center=true&vCenter=true&width=620&lines=Troquei+planilhas+de+obra+por+um+app+offline;Swapped+job-site+sheets+for+an+offline+app;Estudando+Dart+rumo+ao+Flutter;Studying+Dart+on+the+road+to+Flutter">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=E8B84A&center=true&vCenter=true&width=620&lines=Troquei+planilhas+de+obra+por+um+app+offline;Swapped+job-site+sheets+for+an+offline+app;Estudando+JavaScript%2C+base+para+o+Dart;Studying+JavaScript+as+groundwork+for+Dart">
+    <img alt="Troquei planilhas de obra por um app offline / Swapped job-site sheets for an offline app · Estudando JavaScript, base para o Dart / Studying JavaScript as groundwork for Dart" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=8A6210&center=true&vCenter=true&width=620&lines=Troquei+planilhas+de+obra+por+um+app+offline;Swapped+job-site+sheets+for+an+offline+app;Estudando+JavaScript%2C+base+para+o+Dart;Studying+JavaScript+as+groundwork+for+Dart">
   </picture>
 </p>
 
@@ -100,7 +100,7 @@ Native Portuguese · advanced English (Casa Thomas Jefferson).</em>
      porque é a prova de trabalho; ao incluir ou tirar um projeto, atualize o número
      entre parênteses do título. -->
 <details open>
-<summary><b>📌 Projetos em destaque · Featured projects (7)</b></summary>
+<summary><b>📌 Projetos em destaque · Featured projects (8)</b></summary>
 
 #### 🎮 PlayHub · entregue / delivered
 
@@ -123,6 +123,17 @@ Site de uma rede de petshop fictícia contado como um passeio em primeira pessoa
 <img alt="Next.js" src="https://img.shields.io/badge/Next.js-122039?style=flat-square&logo=nextdotjs&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-122039?style=flat-square&logo=typescript&logoColor=white"> <img alt="GSAP" src="https://img.shields.io/badge/GSAP-122039?style=flat-square&logo=greensock&logoColor=white"> <img alt="Three.js" src="https://img.shields.io/badge/Three.js-122039?style=flat-square&logo=threedotjs&logoColor=white">
 
 [Repositório / Repository](https://github.com/IsaacGomes260653/iris-pet-spa) · [Abrir o site / Open the site](https://isaacgomes260653.github.io/iris-pet-spa/)
+
+#### 👕 Ciranda · no ar / live
+
+Brechó online feito em grupo na disciplina Análise e Projeto de Sistemas do UniCEUB, projetado pelo [Lucas Amaral](https://github.com/lucasamarale): cada peça mostra quantas voltas já deu e quanto de água e carbono deixou de ser gasto. JavaScript sem framework, com a arara 3D em React e three.js, testes com `node:test` e CI no GitHub Actions.<br>
+<em>Online thrift store built as a group project for the Systems Analysis and Design course at UniCEUB, designed by <a href="https://github.com/lucasamarale">Lucas Amaral</a>: each garment shows how many rounds it has made and how much water and carbon it has saved. Framework-free JavaScript, with the 3D clothes rack in React and three.js, tests with <code>node:test</code>, and CI on GitHub Actions.</em>
+
+<a href="https://ciranda-seven.vercel.app"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/projetos/ciranda.webp" width="480" height="300" alt="Catálogo do Ciranda: arara 3D com dez peças sobre fundo amarelo e o título Roupa boa não acaba. Ela dá voltas. / Ciranda catalog: 3D rack with ten garments on a yellow background and the headline Roupa boa não acaba. Ela dá voltas."></a>
+
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-122039?style=flat-square&logo=javascript&logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-122039?style=flat-square&logo=react&logoColor=white"> <img alt="Three.js" src="https://img.shields.io/badge/Three.js-122039?style=flat-square&logo=threedotjs&logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-122039?style=flat-square&logo=githubactions&logoColor=white">
+
+[Repositório / Repository](https://github.com/IsaacGomes260653/ciranda) · [Abrir o site / Open the site](https://ciranda-seven.vercel.app)
 
 #### 🍽️ RanchoControl
 
@@ -159,6 +170,8 @@ Meus estudos de Dart rumo ao Flutter: um arquivo por assunto, com casos curtos e
 
 - **[Álbum da Copa](https://github.com/IsaacGomes260653/Album-da-copa)**: álbum digital de figurinhas da Copa 2026 com as 992 figurinhas, multi-álbum e listas de repetidas e faltantes · [abrir / open](https://isaacgomes260653.github.io/Album-da-copa/)<br>
   <em>Digital sticker album for the 2026 World Cup with all 992 stickers, multi-album support, and duplicate and missing lists</em>
+- **[Ciranda · Desenvolvimento Web](https://github.com/IsaacGomes260653/ceub_projeto_seminario_web_2026-1)**: o mesmo brechó em outra versão, feita em grupo para a disciplina de Desenvolvimento Web do UniCEUB: sistema completo com CRUD de usuários, perfis e funcionalidades e acesso por perfil, em React, NestJS e Prisma · [abrir / open](https://ciranda-web.vercel.app)<br>
+  <em>The same thrift store in another version, built as a group for the Web Development course at UniCEUB: a full-stack system with CRUD for users, profiles and features and role-based access, in React, NestJS and Prisma</em>
 - **[TaskFlow](https://github.com/IsaacGomes260653/Sistema-de-Gerenciamento-de-Tarefas)**: CRUD de tarefas com login e controle de acesso por sessão, em PHP e MySQL<br>
   <em>Task CRUD with login and session-based access control, in PHP and MySQL</em>
 
@@ -172,22 +185,19 @@ Meus estudos de Dart rumo ao Flutter: um arquivo por assunto, com casos curtos e
 <!-- ESTUDOS:INICIO -->
 <!-- Gerado a partir do estudos.yml pelo workflow painel-estudos.yml. Não edite aqui: edite o estudos.yml. -->
 
-✅ Concluído / Done · 🔄 Em andamento / In progress · ⬜ Pendente / To do
+✅ Concluído / Done · 🔄 Em andamento / In progress · ⬜ Pendente / To do · ⏸️ Pausado / Paused
 
 <picture>
-  <source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/estudos/flutter-celular-escuro.svg?v=43ba6b7a">
-  <source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/estudos/flutter-celular-claro.svg?v=46725e37">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/estudos/flutter-escuro.svg?v=093d2f57">
-  <img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/estudos/flutter-claro.svg?v=89e491b1" alt="Rumo ao Flutter · Road to Flutter. 1 Lógica: em andamento, 5 de 47 subtemas; 2 POO: pendente, 0 de 27 subtemas; 3 Assíncrono: pendente, 0 de 15 subtemas; 4 Projeto: pendente, 0 de 10 subtemas; 5 Flutter: pendente, 0 de 28 subtemas. / 1 Logic: in progress, 5 of 47 subtopics; 2 OOP: to do, 0 of 27 subtopics; 3 Async: to do, 0 of 15 subtopics; 4 Project: to do, 0 of 10 subtopics; 5 Flutter: to do, 0 of 28 subtopics.">
+  <source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/estudos/flutter-celular-escuro.svg?v=e49c91cc">
+  <source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/estudos/flutter-celular-claro.svg?v=8109da20">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/estudos/flutter-escuro.svg?v=9bebbd1b">
+  <img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/estudos/flutter-claro.svg?v=c4787f9f" alt="Rumo ao Flutter · Road to Flutter. 1 Lógica: pausado, 5 de 47 subtemas; 2 POO: pendente, 0 de 27 subtemas; 3 Assíncrono: pendente, 0 de 15 subtemas; 4 Projeto: pendente, 0 de 10 subtemas; 5 Flutter: pendente, 0 de 28 subtemas. / 1 Logic: paused, 5 of 47 subtopics; 2 OOP: to do, 0 of 27 subtopics; 3 Async: to do, 0 of 15 subtopics; 4 Project: to do, 0 of 10 subtopics; 5 Flutter: to do, 0 of 28 subtopics.">
 </picture>
-
-📍 **Agora / Now:** [`final` × `const` (canonicalização)](https://dart.dev/language/variables#final-and-const) · Variáveis e tipos · etapa 1<br>
-<em>`final` × `const` (canonicalization) · Variables and types · stage 1</em>
 
 <sub>✏️ <a href="https://github.com/IsaacGomes260653/IsaacGomes260653/issues/14">Atualizar progresso · Update progress</a></sub>
 
-<details open>
-<summary><b>1 · Lógica e sintaxe · Logic and syntax</b> — 🔄 Em andamento / In progress · 5/47 ✅</summary>
+<details>
+<summary><b>1 · Lógica e sintaxe · Logic and syntax</b> — ⏸️ Pausado / Paused · 5/47 ✅</summary>
 
 Como o Dart funciona por dentro, variáveis e tipos, operadores, controle de fluxo, funções, coleções, os recursos do Dart 3, erros, ferramentas e testes desde o começo.<br>
 <em>How Dart works under the hood, variables and types, operators, control flow, functions, collections, Dart 3 features, errors, tooling, and tests from day one.</em>
@@ -595,6 +605,26 @@ As três árvores, layout, interface e navegação, estado e arquitetura, dados 
 
 </details>
 
+#### Base: lógica com JavaScript · Groundwork: logic with JavaScript
+
+<details open>
+<summary><b>Lógica de programação com JavaScript · Programming logic with JavaScript</b> — 🔄 Em andamento / In progress · 1/5 ✅</summary>
+
+Variáveis, condições, laços e funções numa linguagem que roda direto no navegador, como base para voltar ao Dart e seguir para o Flutter.<br>
+<em>Variables, conditions, loops and functions in a language that runs straight in the browser, as groundwork for going back to Dart and moving on to Flutter.</em>
+
+**Progresso / Progress:** `██░░░░░░░░` 20% · 1/5 ✅
+
+- ✅ Aula 01: Iniciando com JavaScript · Lesson 01: Getting started with JavaScript · [código / code](https://github.com/IsaacGomes260653/estudos-javascript/tree/main/01-logica-de-programacao/aula-01-iniciando-com-javascript)
+- 🔄 **Aula 02: Condicionais e concatenação · Lesson 02: Conditionals and concatenation**
+- ⬜ Aula 03: Loops e tentativas · Lesson 03: Loops and attempts
+- ⬜ Aula 04: Boas práticas de programação · Lesson 04: Programming best practices
+- ⬜ Aula 05: Desafio · Lesson 05: Challenge
+
+**Onde / Where:** [Alura · Lógica de programação: mergulhe em programação com JavaScript](https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript) · [Meu código: estudos-javascript · My code: estudos-javascript](https://github.com/IsaacGomes260653/estudos-javascript)
+
+</details>
+
 #### Em paralelo: credenciais e ferramentas do trabalho · In parallel: work credentials and tools
 
 <details>
@@ -798,7 +828,7 @@ Java com orientação a objetos e Ruby, como linguagens de apoio.<br>
 - [Flutter & Dart — The Complete Guide (Udemy)](https://www.udemy.com/course/learn-flutter-dart-to-build-ios-android-apps/) (pago / paid) — De Maximilian Schwarzmüller. Comprar só em promoção. · <em>By Maximilian Schwarzmüller. Buy only on sale.</em>
 - [Flutter Course for Beginners (freeCodeCamp)](https://www.freecodecamp.org/news/learn-flutter-full-course/) (gratuito / free) — De 2022: usar só como complemento. · <em>From 2022: use only as a supplement.</em>
 
-<sub>Atualizado em / Updated on 18/11/2026 · gerado automaticamente a partir do <a href="estudos.yml">estudos.yml</a> / auto-generated from <a href="estudos.yml">estudos.yml</a></sub>
+<sub>Atualizado em / Updated on 10/12/2026 · gerado automaticamente a partir do <a href="estudos.yml">estudos.yml</a> / auto-generated from <a href="estudos.yml">estudos.yml</a></sub>
 <!-- ESTUDOS:FIM -->
 
 ---
@@ -810,17 +840,8 @@ Java com orientação a objetos e Ruby, como linguagens de apoio.<br>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Cphp%2Cjava%2Ccpp%2Chtml%2Ccss%2Cflask%2Cnextjs%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=7">
-    <img alt="Python, JavaScript, TypeScript, PHP, Java, C++, HTML, CSS, Flask, Next.js, MySQL, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=python,js,ts,php,java,cpp,html,css,flask,nextjs,mysql,git,github,vscode&theme=light&perline=7">
-  </picture>
-</p>
-
-<p align="center"><b>Aprendendo / Learning</b></p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=dart%2Cflutter&theme=dark">
-    <img alt="Dart, Flutter" src="https://skillicons.dev/icons?i=dart,flutter&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Cdart%2Cphp%2Cjava%2Ccpp%2Chtml%2Ccss%2Cflask%2Cnextjs%2Cflutter%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=8">
+    <img alt="Python, JavaScript, TypeScript, Dart, PHP, Java, C++, HTML, CSS, Flask, Next.js, Flutter, MySQL, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=python,js,ts,dart,php,java,cpp,html,css,flask,nextjs,flutter,mysql,git,github,vscode&theme=light&perline=8">
   </picture>
 </p>
 

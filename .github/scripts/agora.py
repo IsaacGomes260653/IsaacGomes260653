@@ -2,7 +2,7 @@
 
 Cada item do campo agora do estudos.yml (o mesmo da issue do painel, uma linha
 "português | inglês") vira um card:
-- o emoji do começo escolhe o ícone (💼 maleta, 🐾 pata, 📘 livro; outro: faísca);
+- o emoji do começo escolhe o ícone (💼 maleta, 🐾 pata, 📘 livro, 👕 camisa; outro: faísca);
 - o texto até a 1ª vírgula é o título, e o resto, a descrição;
 - o 1º link do item é o destino do card (com a seta ↗ no canto);
 - a 1ª palavra escolhe o selo: Estudando → ESTUDANDO · STUDYING,
@@ -54,12 +54,14 @@ ICONES = {
              '<path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/>'),
     "livro": ('<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5'
               'a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>'),
+    "camisa": ('<path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10'
+               'c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/>'),
     "faisca": ('<path d="M9.94 15.5A2 2 0 0 0 8.5 14.06l-6.14-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5'
                'l1.58-6.14a.5.5 0 0 1 .96 0L14.06 8.5A2 2 0 0 0 15.5 9.94l6.14 1.58a.5.5 0 0 1 0 .96L15.5 14.06'
                'a2 2 0 0 0-1.44 1.44l-1.58 6.14a.5.5 0 0 1-.96 0z"/>'),
 }
 SETA = '<path d="M7 7h10v10"/><path d="M7 17 17 7"/>'
-EMOJIS = {"💼": "maleta", "🐾": "pata", **dict.fromkeys("📘📗📕📙📚📖📓📒", "livro")}
+EMOJIS = {"💼": "maleta", "🐾": "pata", "👕": "camisa", **dict.fromkeys("📘📗📕📙📚📖📓📒", "livro")}
 
 SELOS = {"estudando": ("ESTUDANDO", "STUDYING"), "construindo": ("EM CONSTRUÇÃO", "BUILDING"),
          "no_ar": ("NO AR", "LIVE"), "agora": ("AGORA", "NOW")}

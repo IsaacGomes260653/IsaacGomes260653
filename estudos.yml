@@ -20,7 +20,7 @@ trilhas:
     etapas:
       - numero: 1
         titulo: { pt: "Lógica e sintaxe", en: "Logic and syntax" }
-        status: estudando
+        status: pausado
         conteudo:
           pt: "Como o Dart funciona por dentro, variáveis e tipos, operadores, controle de fluxo, funções, coleções, os recursos do Dart 3, erros, ferramentas e testes desde o começo."
           en: "How Dart works under the hood, variables and types, operators, control flow, functions, collections, Dart 3 features, errors, tooling, and tests from day one."
@@ -284,6 +284,25 @@ trilhas:
           - { nome: "Code With Andrea · Flutter Foundations", url: "https://codewithandrea.com/courses/flutter-foundations/", preco: "US$ 99" }
           - { nome: "Code With Andrea · Flutter in Production", url: "https://codewithandrea.com/courses/flutter-in-production/", preco: "US$ 79 a US$ 119" }
 
+  # Base antes do Dart: a lógica com JavaScript, no curso da Alura (estudos-javascript).
+  - id: javascript
+    titulo: { pt: "Base: lógica com JavaScript", en: "Groundwork: logic with JavaScript" }
+    etapas:
+      - titulo: { pt: "Lógica de programação com JavaScript", en: "Programming logic with JavaScript" }
+        status: estudando
+        conteudo:
+          pt: "Variáveis, condições, laços e funções numa linguagem que roda direto no navegador, como base para voltar ao Dart e seguir para o Flutter."
+          en: "Variables, conditions, loops and functions in a language that runs straight in the browser, as groundwork for going back to Dart and moving on to Flutter."
+        subtemas:
+          - { nome: { pt: "Aula 01: Iniciando com JavaScript", en: "Lesson 01: Getting started with JavaScript" }, status: concluido, codigo: "https://github.com/IsaacGomes260653/estudos-javascript/tree/main/01-logica-de-programacao/aula-01-iniciando-com-javascript" }
+          - { nome: { pt: "Aula 02: Condicionais e concatenação", en: "Lesson 02: Conditionals and concatenation" }, status: estudando }
+          - { nome: { pt: "Aula 03: Loops e tentativas", en: "Lesson 03: Loops and attempts" } }
+          - { nome: { pt: "Aula 04: Boas práticas de programação", en: "Lesson 04: Programming best practices" } }
+          - { nome: { pt: "Aula 05: Desafio", en: "Lesson 05: Challenge" } }
+        onde:
+          - { nome: "Alura · Lógica de programação: mergulhe em programação com JavaScript", url: "https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript" }
+          - { nome: { pt: "Meu código: estudos-javascript", en: "My code: estudos-javascript" }, url: "https://github.com/IsaacGomes260653/estudos-javascript" }
+
   - id: paralelo
     titulo: { pt: "Em paralelo: credenciais e ferramentas do trabalho", en: "In parallel: work credentials and tools" }
     etapas:
@@ -448,8 +467,8 @@ trilhas:
 # Seção "Agora · Now" do README (também dá para editar pela issue do painel).
 agora:
   - { pt: "💼 Estagiário na **[ília](https://ilia.digital)**, conciliado com a graduação", en: "Intern at **[ília](https://ilia.digital)**, alongside my degree" }
-  - { pt: "🐾 Construí o **[Íris Pet Spa](https://isaacgomes260653.github.io/iris-pet-spa/)**, site imersivo em Next.js e WebGL", en: "Built **[Íris Pet Spa](https://isaacgomes260653.github.io/iris-pet-spa/)**, immersive Next.js and WebGL site" }
-  - { pt: "📘 Estudando **[Dart](https://github.com/IsaacGomes260653/estudos-dart)** rumo ao Flutter, na Alura e na documentação oficial", en: "Studying **[Dart](https://github.com/IsaacGomes260653/estudos-dart)** on the road to Flutter, on Alura and the official docs" }
+  - { pt: "👕 Construí o **[Ciranda](https://github.com/IsaacGomes260653/ciranda)**, brechó online feito em grupo · Análise e Projeto de Sistemas", en: "Built **[Ciranda](https://github.com/IsaacGomes260653/ciranda)**, group-built online thrift store · Systems Analysis and Design" }
+  - { pt: "📘 Estudando **[JavaScript](https://github.com/IsaacGomes260653/estudos-javascript)**, lógica de programação na Alura, base para o Dart e o Flutter", en: "Studying **[JavaScript](https://github.com/IsaacGomes260653/estudos-javascript)**, programming logic on Alura, groundwork for Dart and Flutter" }
 
 # Cursos complementares, fora das trilhas: aparecem em "Extras", sem status.
 extras:
