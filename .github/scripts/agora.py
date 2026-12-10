@@ -2,11 +2,13 @@
 
 Cada item do campo agora do estudos.yml (o mesmo da issue do painel, uma linha
 "português | inglês") vira um card:
-- o emoji do começo escolhe o ícone (💼 maleta, 🐾 pata, 📘 livro, 👕 camisa; outro: faísca);
+- o emoji do começo escolhe o ícone (💼 maleta, 🐾 pata, 📘 livro, 👕 camisa,
+  🎓 capelo, 🏅 medalha; outro: faísca);
 - o texto até a 1ª vírgula é o título, e o resto, a descrição;
 - o 1º link do item é o destino do card (com a seta ↗ no canto);
 - a 1ª palavra escolhe o selo: Estudando → ESTUDANDO · STUDYING,
   Construindo → EM CONSTRUÇÃO · BUILDING, Construí → NO AR · LIVE,
+  Concluí → CONCLUÍDO · COMPLETED, Cursando → EM CURSO · IN PROGRESS,
   qualquer outra → AGORA · NOW.
 
 O GitHub não carrega fontes em imagens, então o texto vira contorno da Mona
@@ -59,13 +61,21 @@ ICONES = {
     "faisca": ('<path d="M9.94 15.5A2 2 0 0 0 8.5 14.06l-6.14-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5'
                'l1.58-6.14a.5.5 0 0 1 .96 0L14.06 8.5A2 2 0 0 0 15.5 9.94l6.14 1.58a.5.5 0 0 1 0 .96L15.5 14.06'
                'a2 2 0 0 0-1.44 1.44l-1.58 6.14a.5.5 0 0 1-.96 0z"/>'),
+    # Certificados e cursos (seção Certificados do README).
+    "capelo": ('<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832'
+               'l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>'),
+    "medalha": ('<path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686'
+                'a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/>'),
 }
 SETA = '<path d="M7 7h10v10"/><path d="M7 17 17 7"/>'
-EMOJIS = {"💼": "maleta", "🐾": "pata", "👕": "camisa", **dict.fromkeys("📘📗📕📙📚📖📓📒", "livro")}
+EMOJIS = {"💼": "maleta", "🐾": "pata", "👕": "camisa", "🎓": "capelo", "🏅": "medalha",
+          **dict.fromkeys("📘📗📕📙📚📖📓📒", "livro")}
 
 SELOS = {"estudando": ("ESTUDANDO", "STUDYING"), "construindo": ("EM CONSTRUÇÃO", "BUILDING"),
-         "no_ar": ("NO AR", "LIVE"), "agora": ("AGORA", "NOW")}
-VERBOS = {"estudando": "estudando", "aprendendo": "estudando", "cursando": "estudando",
+         "no_ar": ("NO AR", "LIVE"), "agora": ("AGORA", "NOW"),
+         "concluido": ("CONCLUÍDO", "COMPLETED"), "andamento": ("EM CURSO", "IN PROGRESS")}
+VERBOS = {"estudando": "estudando", "aprendendo": "estudando", "cursando": "andamento",
+          "concluí": "concluido", "terminei": "concluido",
           "construindo": "construindo", "criando": "construindo", "desenvolvendo": "construindo",
           "construí": "no_ar", "criei": "no_ar", "desenvolvi": "no_ar", "lancei": "no_ar", "publiquei": "no_ar"}
 
@@ -176,7 +186,8 @@ def linhas_do_card(c):
     if descricao or description:
         saida.append(("", 0, 0, "", 10))
         saida += [(t, 13, 450, "apoio", 18) for t in quebra(descricao, 13, 450)]
-        saida += [(t, 13, 450, "suave", 18) for t in quebra(description, 13, 450)]
+        if description != descricao:  # nome próprio igual nas duas línguas vai uma vez só
+            saida += [(t, 13, 450, "suave", 18) for t in quebra(description, 13, 450)]
     return saida
 
 
@@ -285,13 +296,18 @@ def teste():
     assert c["descricao"] == ("Site (Next.js, GSAP e WebGL) imersivo", "An immersive site"), c
     assert card({"pt": "Sem emoji, nem link"})["titulo"] == ("Sem emoji", "")
     assert c["icone"] == "maleta" and card({"pt": "📚 Lendo"})["icone"] == "livro"
-    assert card({"pt": "🎓 Formando"})["icone"] == card({"pt": "Sem emoji"})["icone"] == "faisca"
+    assert card({"pt": "🎸 Tocando"})["icone"] == card({"pt": "Sem emoji"})["icone"] == "faisca"
     assert c["selo"] == ("EM CONSTRUÇÃO", "BUILDING")
+    igual = linhas_do_card(card({"pt": "🎓 Concluí X, Cisco", "en": "Completed X, Cisco"}))
+    assert [l[0] for l in igual].count("Cisco") == 1
     assert c["link"] == "https://x" and card({"pt": "Sem link", "en": "[en](https://e)"})["link"] == "https://e"
     assert card({"pt": "📘 Estudando Dart"})["selo"] == ("ESTUDANDO", "STUDYING")
     assert card({"pt": "💼 Estagiário na ília"})["selo"] == ("AGORA", "NOW")
     assert card({"pt": "🐾 Construí o Íris, site"})["selo"] == card({"pt": "Lancei o app"})["selo"] == ("NO AR", "LIVE")
-    assert mede("EM CONSTRUÇÃO · BUILDING", 11, 620, 0.06) + 37 <= TEXTO  # o selo mais longo cabe
+    assert all(mede(" · ".join(selo), 11, 620, 0.06) + 37 <= TEXTO for selo in SELOS.values())  # todo selo cabe
+    assert card({"pt": "🎓 Concluí o Curso, Cisco"})["selo"] == ("CONCLUÍDO", "COMPLETED")
+    assert card({"pt": "🎓 Concluí o Curso"})["icone"] == "capelo"
+    assert card({"pt": "📘 Cursando Lógica, Alura"})["selo"] == ("EM CURSO", "IN PROGRESS")
     assert divide("Sem vírgula") == ("Sem vírgula", "")
     frase = "uma frase bem comprida que precisa quebrar em mais de uma linha dentro do card"
     linhas = quebra(frase, 13, 450)
