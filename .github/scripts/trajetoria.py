@@ -22,9 +22,10 @@ from agora import CSS, ICONES, TEMAS, escreve, mede  # noqa: E402
 SAIDA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "assets", "trajetoria")
 
 # (ícone, quando (pt, en), lugar, o que fiz (pt, en), atual). Só fatos já publicados no perfil.
+# A formatura (dez/2028) fica no texto do Sobre mim: uma data futura no meio da linha embaralharia a ordem.
 ETAPAS = [
     ("capacete", ("2026", "2026"), "GONAR Engenharia Civil", ("Criei o RanchoControl", "Built RanchoControl"), False),
-    ("capelo", ("Formatura em dez/2028", "Graduating Dec 2028"), "UniCEUB",
+    ("capelo", ("Em curso", "In progress"), "UniCEUB",
      ("Ciência da Computação", "Computer Science"), False),
     ("maleta", ("Agora", "Now"), "ília", ("Estagiário de Flutter", "Flutter intern"), True),
 ]
