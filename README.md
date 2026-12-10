@@ -733,7 +733,7 @@ Com a certificação oficial.<br>
 </details>
 
 <details>
-<summary><b>Databricks</b> — ⬜ Pendente / To do · 0/3</summary>
+<summary><b>Databricks</b> — ⏸️ Pausado / Paused · 0/3</summary>
 
 Retomar o curso que comecei e fazer a certificação oficial.<br>
 <em>Pick back up the course I started and take the official certification.</em>
