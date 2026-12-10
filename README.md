@@ -52,8 +52,8 @@
 <!-- Frase digitando gerada pelo enfeites.py (Mona Sans, cores do brand/tokens.json). -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/digitando-escuro.svg?v=1">
-    <img alt="Troquei planilhas de obra por um app offline / Swapped job-site sheets for an offline app · Estudando JavaScript, base para o Dart / Studying JavaScript as groundwork for Dart" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/digitando-claro.svg?v=1">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/digitando-escuro.svg?v=2">
+    <img alt="Estagiário de Flutter na ília / Flutter intern at ília · CI/CD com GitHub Actions nos meus projetos / CI/CD with GitHub Actions in my projects · Projetos web do banco de dados à interface / Web projects from the database to the interface" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/digitando-claro.svg?v=2">
   </picture>
 </p>
 

@@ -31,10 +31,12 @@ NOITE = tokens()["noite"]
 
 # Uma frase por vez, alternando português e inglês. Até ~60 letras cabem.
 FRASES = [
-    "Troquei planilhas de obra por um app offline",
-    "Swapped job-site sheets for an offline app",
-    "Estudando JavaScript, base para o Dart",
-    "Studying JavaScript as groundwork for Dart",
+    "Estagiário de Flutter na ília",
+    "Flutter intern at ília",
+    "CI/CD com GitHub Actions nos meus projetos",
+    "CI/CD with GitHub Actions in my projects",
+    "Projetos web do banco de dados à interface",
+    "Web projects from the database to the interface",
 ]
 
 # ---------------------------------------------------------------- frase digitando
