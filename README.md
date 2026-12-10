@@ -126,8 +126,8 @@ Site de uma rede de petshop fictícia contado como um passeio em primeira pessoa
 
 #### 👕 Ciranda · no ar / live
 
-Brechó online feito em grupo na disciplina Análise e Projeto de Sistemas do UniCEUB, projetado pelo [Lucas Amaral](https://github.com/lucasamarale): cada peça mostra quantas voltas já deu e quanto de água e carbono deixou de ser gasto. JavaScript puro com arara 3D em React e three.js, testes com `node:test` e CI no GitHub Actions.<br>
-<em>Online thrift store built as a group project for the Systems Analysis and Design course at UniCEUB, designed by <a href="https://github.com/lucasamarale">Lucas Amaral</a>: each garment shows how many rounds it has made and how much water and carbon it has saved. Plain JavaScript with a 3D clothes rack in React and three.js, tests with <code>node:test</code>, and CI on GitHub Actions.</em>
+Brechó online feito em grupo na disciplina Análise e Projeto de Sistemas do UniCEUB, projetado pelo [Lucas Amaral](https://github.com/lucasamarale): cada peça mostra quantas voltas já deu e quanto de água e carbono deixou de ser gasto. JavaScript sem framework, com a arara 3D em React e three.js, testes com `node:test` e CI no GitHub Actions.<br>
+<em>Online thrift store built as a group project for the Systems Analysis and Design course at UniCEUB, designed by <a href="https://github.com/lucasamarale">Lucas Amaral</a>: each garment shows how many rounds it has made and how much water and carbon it has saved. Framework-free JavaScript, with the 3D clothes rack in React and three.js, tests with <code>node:test</code>, and CI on GitHub Actions.</em>
 
 <a href="https://ciranda-seven.vercel.app"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/projetos/ciranda.webp" width="480" alt="Catálogo do Ciranda: arara 3D com dez peças sobre fundo amarelo e o título Roupa boa não acaba. Ela dá voltas. / Ciranda catalog: 3D rack with ten garments on a yellow background and the headline Roupa boa não acaba. Ela dá voltas."></a>
 
