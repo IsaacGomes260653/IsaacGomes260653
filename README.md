@@ -841,17 +841,8 @@ Java com orientação a objetos e Ruby, como linguagens de apoio.<br>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Cphp%2Cjava%2Ccpp%2Chtml%2Ccss%2Cflask%2Cnextjs%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=7">
-    <img alt="Python, JavaScript, TypeScript, PHP, Java, C++, HTML, CSS, Flask, Next.js, MySQL, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=python,js,ts,php,java,cpp,html,css,flask,nextjs,mysql,git,github,vscode&theme=light&perline=7">
-  </picture>
-</p>
-
-<p align="center"><b>Aprendendo / Learning</b></p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=dart%2Cflutter&theme=dark">
-    <img alt="Dart, Flutter" src="https://skillicons.dev/icons?i=dart,flutter&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Cdart%2Cphp%2Cjava%2Ccpp%2Chtml%2Ccss%2Cflask%2Cnextjs%2Cflutter%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=8">
+    <img alt="Python, JavaScript, TypeScript, Dart, PHP, Java, C++, HTML, CSS, Flask, Next.js, Flutter, MySQL, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=python,js,ts,dart,php,java,cpp,html,css,flask,nextjs,flutter,mysql,git,github,vscode&theme=light&perline=8">
   </picture>
 </p>
 
