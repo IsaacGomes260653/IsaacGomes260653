@@ -284,6 +284,25 @@ trilhas:
           - { nome: "Code With Andrea · Flutter Foundations", url: "https://codewithandrea.com/courses/flutter-foundations/", preco: "US$ 99" }
           - { nome: "Code With Andrea · Flutter in Production", url: "https://codewithandrea.com/courses/flutter-in-production/", preco: "US$ 79 a US$ 119" }
 
+  # Base antes do Dart: a lógica com JavaScript, no curso da Alura (estudos-javascript).
+  - id: javascript
+    titulo: { pt: "Base: lógica com JavaScript", en: "Groundwork: logic with JavaScript" }
+    etapas:
+      - titulo: { pt: "Lógica de programação com JavaScript", en: "Programming logic with JavaScript" }
+        status: estudando
+        conteudo:
+          pt: "Variáveis, condições, laços e funções numa linguagem que roda direto no navegador, como base para voltar ao Dart e seguir para o Flutter."
+          en: "Variables, conditions, loops and functions in a language that runs straight in the browser, as groundwork for going back to Dart and moving on to Flutter."
+        subtemas:
+          - { nome: { pt: "Aula 01: Iniciando com JavaScript", en: "Lesson 01: Getting started with JavaScript" }, status: concluido, codigo: "https://github.com/IsaacGomes260653/estudos-javascript/tree/main/01-logica-de-programacao/aula-01-iniciando-com-javascript" }
+          - { nome: { pt: "Aula 02: Condicionais e concatenação", en: "Lesson 02: Conditionals and concatenation" }, status: estudando }
+          - { nome: { pt: "Aula 03: Loops e tentativas", en: "Lesson 03: Loops and attempts" } }
+          - { nome: { pt: "Aula 04: Boas práticas de programação", en: "Lesson 04: Programming best practices" } }
+          - { nome: { pt: "Aula 05: Desafio", en: "Lesson 05: Challenge" } }
+        onde:
+          - { nome: "Alura · Lógica de programação: mergulhe em programação com JavaScript", url: "https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript" }
+          - { nome: { pt: "Meu código: estudos-javascript", en: "My code: estudos-javascript" }, url: "https://github.com/IsaacGomes260653/estudos-javascript" }
+
   - id: paralelo
     titulo: { pt: "Em paralelo: credenciais e ferramentas do trabalho", en: "In parallel: work credentials and tools" }
     etapas:

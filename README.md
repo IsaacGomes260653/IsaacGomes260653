@@ -606,6 +606,26 @@ As três árvores, layout, interface e navegação, estado e arquitetura, dados 
 
 </details>
 
+#### Base: lógica com JavaScript · Groundwork: logic with JavaScript
+
+<details open>
+<summary><b>Lógica de programação com JavaScript · Programming logic with JavaScript</b> — 🔄 Em andamento / In progress · 1/5 ✅</summary>
+
+Variáveis, condições, laços e funções numa linguagem que roda direto no navegador, como base para voltar ao Dart e seguir para o Flutter.<br>
+<em>Variables, conditions, loops and functions in a language that runs straight in the browser, as groundwork for going back to Dart and moving on to Flutter.</em>
+
+**Progresso / Progress:** `██░░░░░░░░` 20% · 1/5 ✅
+
+- ✅ Aula 01: Iniciando com JavaScript · Lesson 01: Getting started with JavaScript · [código / code](https://github.com/IsaacGomes260653/estudos-javascript/tree/main/01-logica-de-programacao/aula-01-iniciando-com-javascript)
+- 🔄 **Aula 02: Condicionais e concatenação · Lesson 02: Conditionals and concatenation**
+- ⬜ Aula 03: Loops e tentativas · Lesson 03: Loops and attempts
+- ⬜ Aula 04: Boas práticas de programação · Lesson 04: Programming best practices
+- ⬜ Aula 05: Desafio · Lesson 05: Challenge
+
+**Onde / Where:** [Alura · Lógica de programação: mergulhe em programação com JavaScript](https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript) · [Meu código: estudos-javascript · My code: estudos-javascript](https://github.com/IsaacGomes260653/estudos-javascript)
+
+</details>
+
 #### Em paralelo: credenciais e ferramentas do trabalho · In parallel: work credentials and tools
 
 <details>
