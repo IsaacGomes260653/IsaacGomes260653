@@ -471,6 +471,13 @@ agora:
   - { pt: "📘 Estudando **[JavaScript](https://github.com/IsaacGomes260653/estudos-javascript)**, lógica de programação na Alura, base para o Dart e o Flutter", en: "Studying **[JavaScript](https://github.com/IsaacGomes260653/estudos-javascript)**, programming logic on Alura, groundwork for Dart and Flutter" }
 
 # Cursos complementares, fora das trilhas: aparecem em "Extras", sem status.
+
+# Seção Certificados do README: mesmo formato do agora ("🎓 Concluí ..., emissor").
+# Os cursos em andamento entram sozinhos, a partir das etapas "estudando" com curso no onde.
+certificados:
+  - { pt: "🎓 Concluí **[Networking Essentials](https://www.netacad.com/courses/networking-essentials)**, Cisco Networking Academy", en: "Completed **[Networking Essentials](https://www.netacad.com/courses/networking-essentials)**, Cisco Networking Academy" }
+  - { pt: "🎓 Concluí **[Introdução à IA Moderna](https://www.netacad.com/courses/introduction-to-modern-ai)**, Cisco Networking Academy", en: "Completed **[Introduction to Modern AI](https://www.netacad.com/courses/introduction-to-modern-ai)**, Cisco Networking Academy" }
+
 extras:
   - nome: "Flutter & Dart — The Complete Guide (Udemy)"
     url: "https://www.udemy.com/course/learn-flutter-dart-to-build-ios-android-apps/"

@@ -861,12 +861,19 @@ Java com orientação a objetos e Ruby, como linguagens de apoio.<br>
 <a id="certificados"></a>
 ### 🎓 Certificados · Certificates
 
+<!-- CREDENCIAIS:INICIO -->
+<!-- Gerado a partir do estudos.yml (campo certificados e etapas em andamento) e do conquistas.json. -->
+
 <p align="center">
-  <a href="https://www.netacad.com/courses/networking-essentials"><img alt="Cisco Networking Academy: Networking Essentials" src="https://img.shields.io/badge/Cisco_NetAcad-Networking_Essentials-122039?style=for-the-badge&logo=cisco&logoColor=e8b84a&labelColor=0b1324"></a>
-  <a href="https://www.netacad.com/courses/introduction-to-modern-ai"><img alt="Cisco Networking Academy: Introduction to Modern AI" src="https://img.shields.io/badge/Cisco_NetAcad-Introduction_to_Modern_AI-122039?style=for-the-badge&logo=cisco&logoColor=e8b84a&labelColor=0b1324"></a>
-  <!-- Próximo certificado: copie uma das linhas acima, troque o texto do
-       badge (Emissor-Nome_do_curso, com _ no lugar de espaço) e o link. -->
+  <a href="https://www.netacad.com/courses/networking-essentials"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-1-escuro.svg?v=e86e90e4"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-1-claro.svg?v=47d797f0" width="264" alt="Concluí Networking Essentials: Cisco Networking Academy (Concluído) / Completed Networking Essentials: Cisco Networking Academy (Completed)"></picture></a>
+  <a href="https://www.netacad.com/courses/introduction-to-modern-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-2-escuro.svg?v=77fa891a"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-2-claro.svg?v=12510e56" width="264" alt="Concluí Introdução à IA Moderna: Cisco Networking Academy (Concluído) / Completed Introduction to Modern AI: Cisco Networking Academy (Completed)"></picture></a>
+  <a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-3-escuro.svg?v=0456e822"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-3-claro.svg?v=2fefb103" width="264" alt="Cursando Lógica de programação com JavaScript: Alura · 1 de 5 concluídos (Em curso) / Taking Programming logic with JavaScript: Alura · 1 of 5 done (In progress)"></picture></a>
 </p>
+
+<p align="center">
+  🏅 <a href="https://github.com/IsaacGomes260653?tab=achievements">Conquistas no GitHub · GitHub achievements</a>: Pull Shark ×2 · YOLO · Quickdraw
+</p>
+<!-- CREDENCIAIS:FIM -->
 
 <p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt="Divisória / Divider"></picture></p>
 
