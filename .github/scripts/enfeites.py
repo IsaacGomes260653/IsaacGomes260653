@@ -161,8 +161,9 @@ def divisoria(tema, dl=820):
     )
     estrelas = "".join(f'<path d="{estrela(cx + f * dl, CY + dy, 2.6)}" fill="{miuda}"/>' for f, dy in ESTRELAS)
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{dl}" height="{DA}" viewBox="0 0 {dl} {DA}" role="img"'
-        f' aria-label="Divisória / Divider"><title>Divisória / Divider</title><style>{css}</style><defs>'
+        # Decorativa: no README ela vai com alt="", e aqui fica escondida dos leitores de tela.
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{dl}" height="{DA}" viewBox="0 0 {dl} {DA}"'
+        f' aria-hidden="true"><style>{css}</style><defs>'
         f'<linearGradient id="fe" x1="0" x2="1"><stop offset="0" stop-color="{ouro}" stop-opacity="0"/>'
         f'<stop offset="1" stop-color="{ouro}" stop-opacity=".6"/></linearGradient>'
         f'<linearGradient id="fd" x1="1" x2="0"><stop offset="0" stop-color="{ouro}" stop-opacity="0"/>'
