@@ -599,8 +599,8 @@ def cursos(dados):
             (pt, en), url = lados(e.get("titulo")), texto(primeiro.get("url"))
             casa = lados(primeiro.get("nome"))[0].split(" · ")[0]
             feitos, total = conta(e.get("subtemas"))
-            itens.append({"pt": f"📘 Cursando **[{pt}]({url})**, {casa} · {feitos} de {total} concluídos",
-                          "en": f"Taking **[{en}]({url})**, {casa} · {feitos} of {total} done"})
+            itens.append({"pt": f"📘 Cursando **[{pt}]({url})**, {casa} · {feitos} de {total} aulas",
+                          "en": f"Taking **[{en}]({url})**, {casa} · {feitos} of {total} lessons"})
     return itens
 
 
@@ -781,8 +781,8 @@ def teste():
          "onde": [{"nome": "Alura · Lógica com JS", "url": "https://alura/x"}]},
         {"titulo": "Sem curso", "status": "estudando", "onde": [{"nome": "Livro"}]},
         {"titulo": "Parado", "status": "pausado", "onde": [{"nome": "Alura", "url": "https://alura/y"}]}]}]}
-    assert cursos(trilhas) == [{"pt": "📘 Cursando **[Lógica](https://alura/x)**, Alura · 1 de 2 concluídos",
-                                "en": "Taking **[Logic](https://alura/x)**, Alura · 1 of 2 done"}]
+    assert cursos(trilhas) == [{"pt": "📘 Cursando **[Lógica](https://alura/x)**, Alura · 1 de 2 aulas",
+                                "en": "Taking **[Logic](https://alura/x)**, Alura · 1 of 2 lessons"}]
     assert linha_conquistas([]) == []
     linha = "\n".join(linha_conquistas([{"nome": "Pull Shark", "nivel": 2}, {"nome": "YOLO", "nivel": 1}]))
     assert "Pull Shark ×2 · YOLO" in linha and "×1" not in linha

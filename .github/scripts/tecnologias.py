@@ -38,10 +38,11 @@ GRUPOS = [
         ("Trivy", "trivy"), ("Render", "render"), ("Pytest", "pytest"), ("VS Code", "codigo")]),
 ]
 
-AZ, ICO, ROT = 44, 22, 11      # azulejo, ícone e corpo do nome (px)
-VAO, LINHA = 14, AZ + 8 + 14   # entre azulejos; altura de uma linha de azulejos com o nome
+AZ, ICO = 44, 22               # azulejo e ícone (px)
+VAO, LINHA = 14, AZ + 8 + 15   # entre azulejos; altura de uma linha de azulejos com o nome
 TITULO, SUB = 14, 12           # título do grupo e a tradução
-LAYOUTS = {"": (820, 190), "-celular": (358, 0)}  # largura e coluna dos títulos (0: título em cima)
+# Largura, coluna dos títulos (0: título em cima) e corpo do nome; no celular, 12px para ler na tela pequena.
+LAYOUTS = {"": (820, 190, 11), "-celular": (358, 0, 12)}
 
 with open(os.path.join(AQUI, "icones.json"), encoding="utf-8") as f:
     ICONES = json.load(f)["icones"]
@@ -58,26 +59,32 @@ def icone(slug, x, y, cor):
     return f'<path transform="translate({x:g} {y:g}) scale({k:g})" fill="{cor}" d="{dado}"/>'
 
 
-def largura_do(nome):
-    return max(AZ, mede(nome, ROT, 450)) + VAO
+def largura_do(nome, rot):
+    return max(AZ, mede(nome, rot, 450)) + VAO
 
 
-def linhas_de(itens, largura):
-    """Quebra os azulejos em linhas que cabem na largura."""
-    linhas, atual, x = [], [], 0
-    for item in itens:
-        w = largura_do(item[0])
-        if atual and x + w - VAO > largura:
+def cabe(linha, largura, rot):
+    return sum(largura_do(n, rot) for n, _ in linha) - VAO <= largura
+
+
+def linhas_de(itens, largura, rot):
+    """Quebra os azulejos em linhas que cabem na largura, com o mesmo número de
+    azulejos em cada uma (sem sobrar um sozinho na última), quando dá."""
+    linhas, atual = [], []
+    for item in itens:  # 1º: quantas linhas são precisas, enchendo cada uma
+        if atual and not cabe([*atual, item], largura, rot):
             linhas.append(atual)
-            atual, x = [], 0
+            atual = []
         atual.append(item)
-        x += w
-    return [*linhas, atual] if atual else linhas
+    linhas = [*linhas, atual] if atual else linhas
+    por = -(-len(itens) // max(len(linhas), 1))
+    iguais = [itens[i:i + por] for i in range(0, len(itens), por)]
+    return iguais if len(iguais) == len(linhas) and all(cabe(l, largura, rot) for l in iguais) else linhas
 
 
 def desenha(tema, sufixo):
     T = TEMAS[tema]
-    larg, col = LAYOUTS[sufixo]
+    larg, col, rot = LAYOUTS[sufixo]
     usados, partes, y = {}, [], 0
     for n, (pt, en, itens) in enumerate(GRUPOS):
         if n:
@@ -92,15 +99,15 @@ def desenha(tema, sufixo):
             partes.append(escreve(f"· {en}", w + 6, y + 14, SUB, 450, T["suave"], usados))
             y += 28
             x0 = 0
-        for linha in linhas_de(itens, larg - x0):
+        for linha in linhas_de(itens, larg - x0, rot):
             x = x0
             for nome, slug in linha:
-                w = largura_do(nome) - VAO
+                w = largura_do(nome, rot) - VAO
                 ax = x + (w - AZ) / 2
                 partes.append(f'<rect x="{ax:g}" y="{y}" width="{AZ}" height="{AZ}" rx="11" fill="{T["azulejo"]}"/>')
                 partes.append(icone(slug, ax + (AZ - ICO) / 2, y + (AZ - ICO) / 2, T["ouro"]))
-                nx = x + (w - mede(nome, ROT, 450)) / 2
-                partes.append(escreve(nome, round(nx, 1), y + AZ + 8 + ROT * 0.8, ROT, 450, T["apoio"], usados))
+                nx = x + (w - mede(nome, rot, 450)) / 2
+                partes.append(escreve(nome, round(nx, 1), y + AZ + 8 + rot * 0.8, rot, 450, T["apoio"], usados))
                 x += w + VAO
             y += LINHA + 6
         y -= 6
@@ -130,11 +137,13 @@ def teste():
         ids = {e.get("id") for e in raiz.iter() if e.get("id")}
         assert all(u.get("href")[1:] in ids for u in raiz.iter("{http://www.w3.org/2000/svg}use")), nome
         assert "None" not in svg and len(svg.encode()) < 120_000, (nome, len(svg.encode()))
-    for sufixo, (larg, col) in LAYOUTS.items():  # nenhuma linha passa da largura
+    for sufixo, (larg, col, rot) in LAYOUTS.items():  # nenhuma linha passa da largura e nada se perde
         for *_, itens in GRUPOS:
-            for linha in linhas_de(itens, larg - col):
-                assert sum(largura_do(n) for n, _ in linha) - VAO <= larg - col, (sufixo, linha)
-    assert len(linhas_de(GRUPOS[0][2], LAYOUTS[""][0] - LAYOUTS[""][1])) == 1  # linguagens numa linha no desktop
+            linhas = linhas_de(itens, larg - col, rot)
+            assert all(cabe(l, larg - col, rot) for l in linhas) and sum(linhas, []) == itens, (sufixo, linhas)
+    assert len(linhas_de(GRUPOS[0][2], 820 - 190, 11)) == 1  # linguagens numa linha no desktop
+    seis = [(f"N{i}", "c") for i in range(6)]  # 6 que cabem 5 por linha: 3 + 3, não 5 + 1
+    assert [len(l) for l in linhas_de(seis, 5 * (AZ + VAO) - VAO, 11)] == [3, 3]
     assert 'fill="#8a6210"' in svgs["tecnologias-claro.svg"] and 'fill="#e8b84a"' in svgs["tecnologias-escuro.svg"]
     assert "VS Code" in alt() and alt().count("Docker") == 2
     print("tecnologias: ok")
