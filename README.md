@@ -170,6 +170,8 @@ Meus estudos de Dart rumo ao Flutter: um arquivo por assunto, com casos curtos e
 
 - **[Álbum da Copa](https://github.com/IsaacGomes260653/Album-da-copa)**: álbum digital de figurinhas da Copa 2026 com as 992 figurinhas, multi-álbum e listas de repetidas e faltantes · [abrir / open](https://isaacgomes260653.github.io/Album-da-copa/)<br>
   <em>Digital sticker album for the 2026 World Cup with all 992 stickers, multi-album support, and duplicate and missing lists</em>
+- **[Ciranda · Desenvolvimento Web](https://github.com/IsaacGomes260653/ceub_projeto_seminario_web_2026-1)**: trabalho em grupo do UniCEUB, o brechó com CRUD de usuários, perfis e funcionalidades e acesso por perfil, em React, NestJS e Prisma · [abrir / open](https://ciranda-web.vercel.app)<br>
+  <em>UniCEUB group project for the Web Development course: the thrift store with CRUD for users, profiles and features and role-based access, in React, NestJS and Prisma</em>
 - **[TaskFlow](https://github.com/IsaacGomes260653/Sistema-de-Gerenciamento-de-Tarefas)**: CRUD de tarefas com login e controle de acesso por sessão, em PHP e MySQL<br>
   <em>Task CRUD with login and session-based access control, in PHP and MySQL</em>
 
