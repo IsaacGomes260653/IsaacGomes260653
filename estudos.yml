@@ -474,6 +474,9 @@ agora:
 
 # Seção Certificados do README: mesmo formato do agora ("🎓 Concluí ..., emissor").
 # Os cursos em andamento entram sozinhos, a partir das etapas "estudando" com curso no onde.
+# Conquistas do GitHub que não entram na linha do README (o conquistas.py continua lendo todas).
+conquistas_ocultas: [YOLO]
+
 certificados:
   - { pt: "🎓 Concluí **[Networking Essentials](https://www.netacad.com/courses/networking-essentials)**, Cisco Networking Academy", en: "Completed **[Networking Essentials](https://www.netacad.com/courses/networking-essentials)**, Cisco Networking Academy" }
   - { pt: "🎓 Concluí **[Introdução à IA Moderna](https://www.netacad.com/courses/introduction-to-modern-ai)**, Cisco Networking Academy", en: "Completed **[Introduction to Modern AI](https://www.netacad.com/courses/introduction-to-modern-ai)**, Cisco Networking Academy" }

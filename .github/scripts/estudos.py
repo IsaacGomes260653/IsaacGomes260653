@@ -616,7 +616,10 @@ def linha_conquistas(conquistas):
 
 
 def credenciais(dados, conquistas):
-    """Seção Certificados: certificados, cursos em andamento e conquistas do GitHub."""
+    """Seção Certificados e cursos: certificados, cursos em andamento e conquistas do
+    GitHub (menos as do campo conquistas_ocultas)."""
+    ocultas = set(dados.get("conquistas_ocultas") or [])
+    conquistas = [c for c in conquistas if c["nome"] not in ocultas]
     return secao_de_cards([*(dados.get("certificados") or []), *cursos(dados)], PASTA_CREDENCIAIS,
                  CREDENCIAIS_INICIO, CREDENCIAIS_FIM,
                  "Gerado a partir do estudos.yml (campo certificados e etapas em andamento) e do conquistas.json.",
@@ -793,6 +796,9 @@ def teste():
     assert bloco.startswith(CREDENCIAIS_INICIO) and bloco.endswith(CREDENCIAIS_FIM)
     assert bloco.count("<picture>") == 2 and "(Concluído) /" in bloco and "(Em curso) /" in bloco and "YOLO" in bloco
     assert "🏅" not in credenciais({}, [])[0]  # sem conquistas, sem linha
+    sem_yolo = credenciais({"conquistas_ocultas": ["YOLO"]}, [{"nome": "YOLO"}, {"nome": "Quickdraw", "nivel": 1}])[0]
+    assert "Quickdraw" in sem_yolo and "YOLO" not in sem_yolo
+    assert "🏅" not in credenciais({"conquistas_ocultas": ["YOLO"]}, [{"nome": "YOLO"}])[0]
     print("ok")
 
 

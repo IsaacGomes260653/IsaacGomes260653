@@ -863,7 +863,7 @@ Java com orientação a objetos e Ruby, como linguagens de apoio.<br>
 </p>
 
 <p align="center">
-  🏅 <a href="https://github.com/IsaacGomes260653?tab=achievements">Conquistas no GitHub · GitHub achievements</a>: Pull Shark ×2 · YOLO · Quickdraw
+  🏅 <a href="https://github.com/IsaacGomes260653?tab=achievements">Conquistas no GitHub · GitHub achievements</a>: Pull Shark ×2 · Quickdraw
 </p>
 <!-- CREDENCIAIS:FIM -->
 
