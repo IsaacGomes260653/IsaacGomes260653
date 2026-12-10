@@ -10,6 +10,38 @@
   </picture>
 </p>
 
+<!-- Frase digitando gerada pelo enfeites.py (Mona Sans, cores do brand/tokens.json). -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/digitando-escuro.svg?v=2">
+    <img alt="Estagiário de Flutter na ília / Flutter intern at ília · CI/CD com GitHub Actions nos meus projetos / CI/CD with GitHub Actions in my projects · Projetos web do banco de dados à interface / Web projects from the database to the interface" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/digitando-claro.svg?v=2">
+  </picture>
+</p>
+
+<p align="center">
+  Estagiário na ília · Ciência da Computação no UniCEUB · Brasília, DF<br>
+  <em>Intern at ília · Computer Science student at UniCEUB · Brasília, Brazil</em>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/isaacgomesmoraes/"><img src="https://img.shields.io/badge/LinkedIn-122039?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2U4Yjg0YSIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"></a>
+  <a href="mailto:isaacgm260653@gmail.com"><img src="https://img.shields.io/badge/E--mail-122039?style=flat-square&logo=gmail&logoColor=e8b84a" alt="E-mail"></a>
+</p>
+
+<p align="center">
+  <a href="#agora">Agora&nbsp;/&nbsp;Now</a> ·
+  <a href="#sobre-mim">Sobre&nbsp;/&nbsp;About</a> ·
+  <a href="#projetos">Projetos&nbsp;/&nbsp;Projects</a> ·
+  <a href="#tech-stack">Stack</a> ·
+  <a href="#certificados">Certificados&nbsp;/&nbsp;Certificates</a> ·
+  <a href="#stats">Stats</a> ·
+  <a href="#roadmap">Roadmap</a> ·
+  <a href="#fun-corner">Fun&nbsp;corner</a> ·
+  <a href="#contato">Contato&nbsp;/&nbsp;Contact</a>
+</p>
+
+<p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt=""></picture></p>
+
 <a id="agora"></a>
 ### 📍 Agora · Now
 
@@ -24,7 +56,9 @@
 <!-- AGORA:FIM -->
 
 <details>
-<summary><b>Atividade recente · Recent activity</b> <sub>(atualizada a cada 12h / updated every 12h)</sub></summary>
+<summary><b>Atividade recente · Recent activity</b></summary>
+
+<sub>Atualizada a cada 12h · Updated every 12h</sub>
 
 <!-- ATIVIDADE:INICIO -->
 <!-- Gerado pelo workflow atividade.yml a partir dos eventos públicos do GitHub. Não edite aqui. -->
@@ -49,50 +83,31 @@
 
 </details>
 
-<!-- Frase digitando gerada pelo enfeites.py (Mona Sans, cores do brand/tokens.json). -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/digitando-escuro.svg?v=2">
-    <img alt="Estagiário de Flutter na ília / Flutter intern at ília · CI/CD com GitHub Actions nos meus projetos / CI/CD with GitHub Actions in my projects · Projetos web do banco de dados à interface / Web projects from the database to the interface" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/digitando-claro.svg?v=2">
-  </picture>
-</p>
-
-<p align="center">
-  Estagiário na ília · Ciência da Computação no UniCEUB · Brasília, DF<br>
-  <em>Intern at ília · Computer Science student at UniCEUB · Brasília, Brazil</em>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/isaacgomesmoraes/"><img src="https://img.shields.io/badge/LinkedIn-122039?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2U4Yjg0YSIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"></a>
-  <a href="mailto:isaacgm260653@gmail.com"><img src="https://img.shields.io/badge/E--mail-122039?style=flat-square&logo=gmail&logoColor=e8b84a" alt="E-mail"></a>
-</p>
-
-<p align="center">
-  <a href="#sobre-mim">Sobre&nbsp;/&nbsp;About</a> ·
-  <a href="#agora">Agora&nbsp;/&nbsp;Now</a> ·
-  <a href="#projetos">Projetos&nbsp;/&nbsp;Projects</a> ·
-  <a href="#roadmap">Roadmap</a> ·
-  <a href="#tech-stack">Stack</a> ·
-  <a href="#certificados">Certificados e cursos&nbsp;/&nbsp;Certificates and courses</a> ·
-  <a href="#stats">Stats</a> ·
-  <a href="#fun-corner">Fun&nbsp;corner</a> ·
-  <a href="#contato">Contato&nbsp;/&nbsp;Contact</a>
-</p>
-
 <p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt=""></picture></p>
 
 <a id="sobre-mim"></a>
 ### 👋 Sobre mim · About me
 
-Estagiário na **ília** e estudante de Ciência da Computação no **UniCEUB**, em Brasília, com formatura prevista para dez/2028.\
-Antes, na **GONAR Engenharia Civil**, criei o **RanchoControl**, um sistema offline que substituiu as planilhas de refeição e presença das obras.\
+Em Brasília, com formatura prevista para dez/2028.\
+O **RanchoControl** é um sistema offline que substituiu as planilhas de refeição e presença das obras.\
 Gosto de construir a aplicação inteira, do banco de dados à interface, com testes e deploy.\
 Português nativo · inglês avançado (Casa Thomas Jefferson).
 
-<em>Intern at <b>ília</b> and Computer Science student at <b>UniCEUB</b> in Brasília, Brazil, graduating in Dec 2028.<br>
-Before that, at <b>GONAR Engenharia Civil</b>, I built <b>RanchoControl</b>, an offline system that replaced the meal and attendance spreadsheets on the company's construction sites.<br>
+<em>Based in Brasília, Brazil, graduating in Dec 2028.<br>
+<b>RanchoControl</b> is an offline system that replaced the meal and attendance spreadsheets on construction sites.<br>
 I like building the whole application, from the database to the interface, with tests and deploy.<br>
 Native Portuguese · advanced English (Casa Thomas Jefferson).</em>
+
+<!-- Trajetória gerada pelo trajetoria.py (azulejos e ícones dos cards do Agora, cores do brand/tokens.json).
+     Para mudar as etapas, edite ETAPAS no script. -->
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/trajetoria/trajetoria-celular-escuro.svg?v=3">
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/trajetoria/trajetoria-celular-claro.svg?v=3">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/trajetoria/trajetoria-escuro.svg?v=3">
+    <img alt="Trajetória: GONAR Engenharia Civil (2026): Criei o RanchoControl → UniCEUB (Em curso): Ciência da Computação → ília (Desde out/2026): Estagiário de Flutter / Path: GONAR Engenharia Civil (2026): Built RanchoControl → UniCEUB (In progress): Computer Science → ília (Since Oct 2026): Flutter intern" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/trajetoria/trajetoria-claro.svg?v=3">
+  </picture>
+</p>
 
 <p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt=""></picture></p>
 
@@ -176,6 +191,93 @@ Meus estudos de Dart rumo ao Flutter: um arquivo por assunto, com casos curtos e
 - **[TaskFlow](https://github.com/IsaacGomes260653/Sistema-de-Gerenciamento-de-Tarefas)**: CRUD de tarefas com login e controle de acesso por sessão, em PHP e MySQL<br>
   <em>Task CRUD with login and session-based access control, in PHP and MySQL</em>
 
+</details>
+
+<p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt=""></picture></p>
+
+<a id="tech-stack"></a>
+### 🛠️ Tecnologias · Tech stack
+
+<!-- Gerada pelo tecnologias.py (ícones do Simple Icons em dourado, cores do brand/tokens.json),
+     com os grupos Uso, Já usei em projetos e Estudo pausado. Para mudar a lista, edite GRUPOS no script. -->
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-celular-escuro.svg?v=1">
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-celular-claro.svg?v=1">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-escuro.svg?v=1">
+    <img alt="Tecnologias. Uso: Dart, Flutter, JavaScript, Git, GitHub Actions; Já usei em projetos: Python, TypeScript, PHP, Java, C, HTML, CSS, React, Next.js, Tailwind CSS, Three.js, GSAP, Flask, NestJS, Prisma, MySQL, GitHub, Docker, Trivy, Render, Pytest, VS Code; Estudo pausado: Databricks / Tech stack. I use: Dart, Flutter, JavaScript, Git, GitHub Actions; Used in projects: Python, TypeScript, PHP, Java, C, HTML, CSS, React, Next.js, Tailwind CSS, Three.js, GSAP, Flask, NestJS, Prisma, MySQL, GitHub, Docker, Trivy, Render, Pytest, VS Code; Paused studies: Databricks" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-claro.svg?v=1">
+  </picture>
+</p>
+
+<p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt=""></picture></p>
+
+<a id="certificados"></a>
+### 🎓 Certificados e cursos · Certificates and courses
+
+<!-- CREDENCIAIS:INICIO -->
+<!-- Gerado a partir do estudos.yml (campo certificados e etapas em andamento) e do conquistas.json. -->
+
+<p align="center">
+  <a href="https://www.netacad.com/courses/networking-essentials"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-1-escuro.svg?v=e86e90e4"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-1-claro.svg?v=47d797f0" width="264" alt="Concluí Networking Essentials: Cisco Networking Academy (Concluído) / Completed Networking Essentials: Cisco Networking Academy (Completed)"></picture></a>
+  <a href="https://www.netacad.com/courses/introduction-to-modern-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-2-escuro.svg?v=77fa891a"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-2-claro.svg?v=12510e56" width="264" alt="Concluí Introdução à IA Moderna: Cisco Networking Academy (Concluído) / Completed Introduction to Modern AI: Cisco Networking Academy (Completed)"></picture></a>
+  <a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-3-escuro.svg?v=820d1f1f"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-3-claro.svg?v=24ffe1f7" width="264" alt="Cursando Lógica de programação com JavaScript: Alura · 1 de 5 aulas (Em curso) / Taking Programming logic with JavaScript: Alura · 1 of 5 lessons (In progress)"></picture></a>
+</p>
+
+<p align="center">
+  🏅 <a href="https://github.com/IsaacGomes260653?tab=achievements">Conquistas no GitHub · GitHub achievements</a>: Pull Shark ×2 · Quickdraw
+</p>
+<!-- CREDENCIAIS:FIM -->
+
+<p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt=""></picture></p>
+
+<a id="stats"></a>
+### 📊 Estatísticas · Stats
+
+<div align="center">
+
+<!-- Painel gerado pela Action summary-cards.yml (.github/scripts/estatisticas.py)
+     a cada 6h e a cada push, com as cores do brand/tokens.json. Versões para
+     celular e desktop, nos temas claro e escuro (branch output-stats). -->
+<picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-stats/painel-celular-escuro.svg">
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-stats/painel-celular-claro.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-stats/painel-escuro.svg">
+  <img alt="Atividade no GitHub: contribuições no último ano, sequência atual e maior sequência pelo calendário do perfil, commits desde 2025, pull requests e repositórios públicos com contribuição / GitHub activity: contributions in the last year, current and longest streak from the profile calendar, commits since 2025, pull requests and public repos contributed to" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-stats/painel-claro.svg">
+</picture>
+
+<sub>Contribuições e sequências: último ano, pelo mesmo calendário do perfil, no horário de Brasília · Commits e pull requests: desde a criação da conta (2025) · Repositórios: só os públicos<br>
+<em>Contributions and streaks: last year, from the same calendar as the profile, in Brasília time · Commits and pull requests: since the account was created (2025) · Repos: public only</em></sub>
+
+</div>
+
+<details>
+<summary><b>Mais estatísticas · More stats</b> <sub>(linguagens e calendário / languages and calendar)</sub></summary>
+<br>
+<div align="center">
+
+<!-- Trocado pelo mesmo motivo do grafico de atividade: o card antigo
+     (servico compartilhado na Vercel) ficava com dados desatualizados
+     por causa do cache dele. Este e gerado pela nossa propria Action
+     lowlighter/metrics a cada 6h, direto a partir do byte-size real
+     das linguagens nos repositorios, e vestido com as cores do
+     brand/tokens.json pelo recolore.py. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-metrics/metrics.plugin.languages-escuro.svg">
+  <img alt="Linguagens mais usadas nos meus repositórios, por tamanho de código / Most used languages in my repositories, by code size" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-metrics/metrics.plugin.languages-claro.svg">
+</picture>
+
+<a id="activity-graph"></a>
+<!-- Gráfico gerado por GitHub Action (lowlighter/metrics), sem depender de
+     nenhum serviço externo hospedado (a instância antiga na Vercel exigia
+     um token configurado manualmente lá e parou de funcionar). A Action
+     roda a cada 6h e publica o SVG no branch output-metrics. O calendário
+     conta contribuições até ontem; o painel acima inclui hoje. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-metrics/metrics.plugin.isocalendar-escuro.svg">
+  <img alt="Calendário isométrico das contribuições no último ano / Isometric calendar of contributions over the last year" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-metrics/metrics.plugin.isocalendar-claro.svg">
+</picture>
+
+</div>
 </details>
 
 <p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt=""></picture></p>
@@ -831,93 +933,6 @@ Java com orientação a objetos e Ruby, como linguagens de apoio.<br>
 
 <sub>Atualizado em / Updated on 10/12/2026 · gerado automaticamente a partir do <a href="estudos.yml">estudos.yml</a> / auto-generated from <a href="estudos.yml">estudos.yml</a></sub>
 <!-- ESTUDOS:FIM -->
-
-<p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt=""></picture></p>
-
-<a id="tech-stack"></a>
-### 🛠️ Tecnologias · Tech stack
-
-<!-- Gerada pelo tecnologias.py (ícones do Simple Icons em dourado, cores do brand/tokens.json),
-     com os grupos Uso, Já usei em projetos e Estudo pausado. Para mudar a lista, edite GRUPOS no script. -->
-<p align="center">
-  <picture>
-    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-celular-escuro.svg?v=1">
-    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-celular-claro.svg?v=1">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-escuro.svg?v=1">
-    <img alt="Tecnologias. Uso: Dart, Flutter, JavaScript, Git, GitHub Actions; Já usei em projetos: Python, TypeScript, PHP, Java, C, HTML, CSS, React, Next.js, Tailwind CSS, Three.js, GSAP, Flask, NestJS, Prisma, MySQL, GitHub, Docker, Trivy, Render, Pytest, VS Code; Estudo pausado: Databricks / Tech stack. I use: Dart, Flutter, JavaScript, Git, GitHub Actions; Used in projects: Python, TypeScript, PHP, Java, C, HTML, CSS, React, Next.js, Tailwind CSS, Three.js, GSAP, Flask, NestJS, Prisma, MySQL, GitHub, Docker, Trivy, Render, Pytest, VS Code; Paused studies: Databricks" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-claro.svg?v=1">
-  </picture>
-</p>
-
-<p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt=""></picture></p>
-
-<a id="certificados"></a>
-### 🎓 Certificados e cursos · Certificates and courses
-
-<!-- CREDENCIAIS:INICIO -->
-<!-- Gerado a partir do estudos.yml (campo certificados e etapas em andamento) e do conquistas.json. -->
-
-<p align="center">
-  <a href="https://www.netacad.com/courses/networking-essentials"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-1-escuro.svg?v=e86e90e4"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-1-claro.svg?v=47d797f0" width="264" alt="Concluí Networking Essentials: Cisco Networking Academy (Concluído) / Completed Networking Essentials: Cisco Networking Academy (Completed)"></picture></a>
-  <a href="https://www.netacad.com/courses/introduction-to-modern-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-2-escuro.svg?v=77fa891a"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-2-claro.svg?v=12510e56" width="264" alt="Concluí Introdução à IA Moderna: Cisco Networking Academy (Concluído) / Completed Introduction to Modern AI: Cisco Networking Academy (Completed)"></picture></a>
-  <a href="https://cursos.alura.com.br/course/logica-programacao-mergulhe-programacao-javascript"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-3-escuro.svg?v=820d1f1f"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/credenciais/card-3-claro.svg?v=24ffe1f7" width="264" alt="Cursando Lógica de programação com JavaScript: Alura · 1 de 5 aulas (Em curso) / Taking Programming logic with JavaScript: Alura · 1 of 5 lessons (In progress)"></picture></a>
-</p>
-
-<p align="center">
-  🏅 <a href="https://github.com/IsaacGomes260653?tab=achievements">Conquistas no GitHub · GitHub achievements</a>: Pull Shark ×2 · Quickdraw
-</p>
-<!-- CREDENCIAIS:FIM -->
-
-<p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt=""></picture></p>
-
-<a id="stats"></a>
-### 📊 Estatísticas · Stats
-
-<div align="center">
-
-<!-- Painel gerado pela Action summary-cards.yml (.github/scripts/estatisticas.py)
-     a cada 6h e a cada push, com as cores do brand/tokens.json. Versões para
-     celular e desktop, nos temas claro e escuro (branch output-stats). -->
-<picture>
-  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-stats/painel-celular-escuro.svg">
-  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-stats/painel-celular-claro.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-stats/painel-escuro.svg">
-  <img alt="Atividade no GitHub: contribuições no último ano, sequência atual e maior sequência pelo calendário do perfil, commits desde 2025, pull requests e repositórios públicos com contribuição / GitHub activity: contributions in the last year, current and longest streak from the profile calendar, commits since 2025, pull requests and public repos contributed to" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-stats/painel-claro.svg">
-</picture>
-
-<sub>Contribuições e sequências: último ano, pelo mesmo calendário do perfil, no horário de Brasília · Commits e pull requests: desde a criação da conta (2025) · Repositórios: só os públicos<br>
-<em>Contributions and streaks: last year, from the same calendar as the profile, in Brasília time · Commits and pull requests: since the account was created (2025) · Repos: public only</em></sub>
-
-</div>
-
-<details>
-<summary><b>Mais estatísticas · More stats</b> <sub>(linguagens e calendário / languages and calendar)</sub></summary>
-<br>
-<div align="center">
-
-<!-- Trocado pelo mesmo motivo do grafico de atividade: o card antigo
-     (servico compartilhado na Vercel) ficava com dados desatualizados
-     por causa do cache dele. Este e gerado pela nossa propria Action
-     lowlighter/metrics a cada 6h, direto a partir do byte-size real
-     das linguagens nos repositorios, e vestido com as cores do
-     brand/tokens.json pelo recolore.py. -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-metrics/metrics.plugin.languages-escuro.svg">
-  <img alt="Linguagens mais usadas nos meus repositórios, por tamanho de código / Most used languages in my repositories, by code size" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-metrics/metrics.plugin.languages-claro.svg">
-</picture>
-
-<a id="activity-graph"></a>
-<!-- Gráfico gerado por GitHub Action (lowlighter/metrics), sem depender de
-     nenhum serviço externo hospedado (a instância antiga na Vercel exigia
-     um token configurado manualmente lá e parou de funcionar). A Action
-     roda a cada 6h e publica o SVG no branch output-metrics. O calendário
-     conta contribuições até ontem; o painel acima inclui hoje. -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-metrics/metrics.plugin.isocalendar-escuro.svg">
-  <img alt="Calendário isométrico das contribuições no último ano / Isometric calendar of contributions over the last year" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-metrics/metrics.plugin.isocalendar-claro.svg">
-</picture>
-
-</div>
-</details>
 
 <p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt=""></picture></p>
 
