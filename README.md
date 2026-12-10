@@ -96,6 +96,17 @@ Before that, at <b>GONAR Engenharia Civil</b>, I built <b>RanchoControl</b>, an 
 I like building the whole application, from the database to the interface, with tests and deploy.<br>
 Native Portuguese · advanced English (Casa Thomas Jefferson).</em>
 
+<!-- Trajetória gerada pelo trajetoria.py (azulejos e ícones dos cards do Agora, cores do brand/tokens.json).
+     Para mudar as etapas, edite ETAPAS no script. -->
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/trajetoria/trajetoria-celular-escuro.svg?v=1">
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/trajetoria/trajetoria-celular-claro.svg?v=1">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/trajetoria/trajetoria-escuro.svg?v=1">
+    <img alt="Trajetória: GONAR Engenharia Civil (2026): Criei o RanchoControl → UniCEUB (Formatura em dez/2028): Ciência da Computação → ília (agora): Estagiário de Flutter / Path: GONAR Engenharia Civil (2026): Built RanchoControl → UniCEUB (Graduating Dec 2028): Computer Science → ília (now): Flutter intern" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/trajetoria/trajetoria-claro.svg?v=1">
+  </picture>
+</p>
+
 <p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt=""></picture></p>
 
 <a id="projetos"></a>
