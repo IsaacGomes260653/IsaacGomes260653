@@ -56,7 +56,9 @@
 <!-- AGORA:FIM -->
 
 <details>
-<summary><b>Atividade recente · Recent activity</b> <sub>(atualizada a cada 12h / updated every 12h)</sub></summary>
+<summary><b>Atividade recente · Recent activity</b></summary>
+
+<sub>Atualizada a cada 12h · Updated every 12h</sub>
 
 <!-- ATIVIDADE:INICIO -->
 <!-- Gerado pelo workflow atividade.yml a partir dos eventos públicos do GitHub. Não edite aqui. -->
