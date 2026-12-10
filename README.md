@@ -73,7 +73,7 @@
   <a href="#projetos">Projetos&nbsp;/&nbsp;Projects</a> ·
   <a href="#roadmap">Roadmap</a> ·
   <a href="#tech-stack">Stack</a> ·
-  <a href="#certificados">Certificados&nbsp;/&nbsp;Certificates</a> ·
+  <a href="#certificados">Certificados e cursos&nbsp;/&nbsp;Certificates and courses</a> ·
   <a href="#stats">Stats</a> ·
   <a href="#fun-corner">Fun&nbsp;corner</a> ·
   <a href="#contato">Contato&nbsp;/&nbsp;Contact</a>
@@ -851,7 +851,7 @@ Java com orientação a objetos e Ruby, como linguagens de apoio.<br>
 <p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt="Divisória / Divider"></picture></p>
 
 <a id="certificados"></a>
-### 🎓 Certificados · Certificates
+### 🎓 Certificados e cursos · Certificates and courses
 
 <!-- CREDENCIAIS:INICIO -->
 <!-- Gerado a partir do estudos.yml (campo certificados e etapas em andamento) e do conquistas.json. -->
