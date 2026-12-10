@@ -49,10 +49,11 @@
 
 </details>
 
+<!-- Frase digitando gerada pelo enfeites.py (Mona Sans, cores do brand/tokens.json). -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=E8B84A&center=true&vCenter=true&width=620&lines=Troquei+planilhas+de+obra+por+um+app+offline;Swapped+job-site+sheets+for+an+offline+app;Estudando+JavaScript%2C+base+para+o+Dart;Studying+JavaScript+as+groundwork+for+Dart">
-    <img alt="Troquei planilhas de obra por um app offline / Swapped job-site sheets for an offline app · Estudando JavaScript, base para o Dart / Studying JavaScript as groundwork for Dart" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=8A6210&center=true&vCenter=true&width=620&lines=Troquei+planilhas+de+obra+por+um+app+offline;Swapped+job-site+sheets+for+an+offline+app;Estudando+JavaScript%2C+base+para+o+Dart;Studying+JavaScript+as+groundwork+for+Dart">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/digitando-escuro.svg?v=1">
+    <img alt="Troquei planilhas de obra por um app offline / Swapped job-site sheets for an offline app · Estudando JavaScript, base para o Dart / Studying JavaScript as groundwork for Dart" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/digitando-claro.svg?v=1">
   </picture>
 </p>
 
@@ -78,7 +79,7 @@
   <a href="#contato">Contato&nbsp;/&nbsp;Contact</a>
 </p>
 
----
+<p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt="Divisória / Divider"></picture></p>
 
 <a id="sobre-mim"></a>
 ### 👋 Sobre mim · About me
@@ -93,7 +94,7 @@ Before that, at <b>GONAR Engenharia Civil</b>, I built <b>RanchoControl</b>, an 
 I like building the whole application, from the database to the interface, with tests and deploy.<br>
 Native Portuguese · advanced English (Casa Thomas Jefferson).</em>
 
----
+<p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt="Divisória / Divider"></picture></p>
 
 <a id="projetos"></a>
 <!-- Escrita à mão: nenhum workflow reescreve esta seção. Fica aberta por padrão,
@@ -177,7 +178,7 @@ Meus estudos de Dart rumo ao Flutter: um arquivo por assunto, com casos curtos e
 
 </details>
 
----
+<p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt="Divisória / Divider"></picture></p>
 
 <a id="roadmap"></a>
 ### 🗺️ Roadmap de estudos · Study roadmap
@@ -733,7 +734,7 @@ Com a certificação oficial.<br>
 </details>
 
 <details>
-<summary><b>Databricks</b> — ⬜ Pendente / To do · 0/3</summary>
+<summary><b>Databricks</b> — ⏸️ Pausado / Paused · 0/3</summary>
 
 Retomar o curso que comecei e fazer a certificação oficial.<br>
 <em>Pick back up the course I started and take the official certification.</em>
@@ -831,7 +832,7 @@ Java com orientação a objetos e Ruby, como linguagens de apoio.<br>
 <sub>Atualizado em / Updated on 10/12/2026 · gerado automaticamente a partir do <a href="estudos.yml">estudos.yml</a> / auto-generated from <a href="estudos.yml">estudos.yml</a></sub>
 <!-- ESTUDOS:FIM -->
 
----
+<p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt="Divisória / Divider"></picture></p>
 
 <a id="tech-stack"></a>
 ### 🛠️ Tecnologias · Tech stack
@@ -851,7 +852,7 @@ Java com orientação a objetos e Ruby, como linguagens de apoio.<br>
   <img alt="Databricks: estudo pausado / Databricks: studies paused" src="https://img.shields.io/badge/Databricks-pausado_%2F_paused-122039?style=flat-square&logo=databricks&logoColor=white&labelColor=0b1324">
 </p>
 
----
+<p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt="Divisória / Divider"></picture></p>
 
 <a id="certificados"></a>
 ### 🎓 Certificados · Certificates
@@ -863,7 +864,7 @@ Java com orientação a objetos e Ruby, como linguagens de apoio.<br>
        badge (Emissor-Nome_do_curso, com _ no lugar de espaço) e o link. -->
 </p>
 
----
+<p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt="Divisória / Divider"></picture></p>
 
 <a id="stats"></a>
 ### 📊 Estatísticas · Stats
@@ -886,7 +887,7 @@ Java com orientação a objetos e Ruby, como linguagens de apoio.<br>
 </div>
 
 <details>
-<summary><b>Mais estatísticas · More stats</b> <sub>(linguagens e calendários / languages and calendars)</sub></summary>
+<summary><b>Mais estatísticas · More stats</b> <sub>(linguagens e calendário / languages and calendar)</sub></summary>
 <br>
 <div align="center">
 
@@ -912,17 +913,10 @@ Java com orientação a objetos e Ruby, como linguagens de apoio.<br>
   <img alt="Calendário isométrico das contribuições no último ano / Isometric calendar of contributions over the last year" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-metrics/metrics.plugin.isocalendar-claro.svg">
 </picture>
 
-<!-- Calendário 3D gerado pela Action profile-3d.yml (yoshi389111/github-profile-3d-contrib)
-     a cada 6h, nas cores do brand/tokens.json pelo calendario3d.py (branch output-3d). -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-3d/calendario-3d-escuro.svg">
-  <img alt="Calendário 3D das contribuições no último ano, com as linguagens e o radar de commits, pull requests, issues, revisões e repositórios / 3D calendar of contributions over the last year, with languages and a radar of commits, pull requests, issues, reviews and repositories" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/output-3d/calendario-3d-claro.svg">
-</picture>
-
 </div>
 </details>
 
----
+<p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt="Divisória / Divider"></picture></p>
 
 <a id="fun-corner"></a>
 ### 🕹️ Cantinho descontraído · Fun corner
@@ -951,7 +945,7 @@ Java com orientação a objetos e Ruby, como linguagens de apoio.<br>
 
 </div>
 
----
+<p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-escuro.svg?v=1"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-celular-claro.svg?v=1"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-escuro.svg?v=1"><img src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/enfeites/divisoria-claro.svg?v=1" alt="Divisória / Divider"></picture></p>
 
 <a id="contato"></a>
 ### 📬 Contato · Contact

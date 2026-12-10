@@ -9,6 +9,7 @@ on:
       - .github/scripts/estudos.py
       - .github/scripts/painel.py
       - .github/scripts/agora.py
+      - .github/scripts/enfeites.py
       - .github/scripts/glifos.json
       - .github/workflows/painel-estudos.yml
   # Minuto quebrado de propósito: na virada da hora e nos quartos de hora o
@@ -22,7 +23,7 @@ on:
     types: [edited]
 
 permissions:
-  contents: write # commit do estudos.yml, do README e das imagens (roadmap e cards do Agora)
+  contents: write # commit do estudos.yml, do README e das imagens (roadmap, cards do Agora e enfeites)
   issues: write   # manter as caixinhas da issue iguais ao estudos.yml
 
 # Este workflow e o atividade.yml são os únicos que reescrevem o README no
@@ -56,6 +57,7 @@ jobs:
           python3 .github/scripts/agora.py --teste
           python3 .github/scripts/estudos.py --teste
           python3 .github/scripts/painel.py --teste
+          python3 .github/scripts/enfeites.py --teste
 
       # O corpo vem da API na hora (e não do evento), para pegar a versão mais
       # nova se várias caixinhas forem marcadas em sequência. Ele só é lido
@@ -71,6 +73,10 @@ jobs:
 
       - name: gera o painel a partir do estudos.yml
         run: yq -o=json estudos.yml | python3 .github/scripts/estudos.py
+
+      # Frase digitando e divisória do README (não dependem do estudos.yml).
+      - name: gera os enfeites
+        run: python3 .github/scripts/enfeites.py
 
       # Quando o estudos.yml muda por fora da issue, as caixinhas acompanham.
       # Numa edição da própria issue isso não roda, para não sobrescrever uma
@@ -90,7 +96,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A estudos.yml README.md assets/estudos assets/agora # -A: card de item removido sai junto
+          git add -A estudos.yml README.md assets/estudos assets/agora assets/enfeites # -A: card de item removido sai junto
           git diff --cached --quiet && exit 0
           mensagem="chore: atualiza painel de estudos"
           [ "$GITHUB_EVENT_NAME" = issues ] && mensagem="chore: atualiza progresso de estudos"
