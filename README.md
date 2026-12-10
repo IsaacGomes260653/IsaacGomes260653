@@ -839,10 +839,14 @@ Java com orientação a objetos e Ruby, como linguagens de apoio.<br>
 
 <p align="center"><b>Uso / I use</b></p>
 
+<!-- Gerada pelo tecnologias.py (ícones do Simple Icons em dourado, cores do brand/tokens.json).
+     Para mudar a lista, edite GRUPOS no script. -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Cdart%2Cphp%2Cjava%2Ccpp%2Chtml%2Ccss%2Cflask%2Cnextjs%2Cflutter%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=8">
-    <img alt="Python, JavaScript, TypeScript, Dart, PHP, Java, C++, HTML, CSS, Flask, Next.js, Flutter, MySQL, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=python,js,ts,dart,php,java,cpp,html,css,flask,nextjs,flutter,mysql,git,github,vscode&theme=light&perline=8">
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-celular-escuro.svg?v=1">
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-celular-claro.svg?v=1">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-escuro.svg?v=1">
+    <img alt="Tecnologias. Linguagens: Python, JavaScript, TypeScript, Dart, PHP, Java, C, HTML, CSS; Front-end e mobile: React, Next.js, Tailwind CSS, Three.js, GSAP, Flutter; Back-end e dados: Flask, NestJS, Prisma, MySQL; DevOps e ferramentas: Git, GitHub, GitHub Actions, Docker, Trivy, Render, Pytest, VS Code / Tech stack. Languages: Python, JavaScript, TypeScript, Dart, PHP, Java, C, HTML, CSS; Front end and mobile: React, Next.js, Tailwind CSS, Three.js, GSAP, Flutter; Back end and data: Flask, NestJS, Prisma, MySQL; DevOps and tools: Git, GitHub, GitHub Actions, Docker, Trivy, Render, Pytest, VS Code" src="https://raw.githubusercontent.com/IsaacGomes260653/IsaacGomes260653/main/assets/tecnologias/tecnologias-claro.svg?v=1">
   </picture>
 </p>
 
