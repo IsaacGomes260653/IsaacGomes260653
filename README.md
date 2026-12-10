@@ -33,7 +33,7 @@
   <a href="#sobre-mim">Sobre&nbsp;/&nbsp;About</a> ·
   <a href="#projetos">Projetos&nbsp;/&nbsp;Projects</a> ·
   <a href="#tech-stack">Stack</a> ·
-  <a href="#certificados">Certificados e cursos&nbsp;/&nbsp;Certificates and courses</a> ·
+  <a href="#certificados">Certificados&nbsp;/&nbsp;Certificates</a> ·
   <a href="#stats">Stats</a> ·
   <a href="#roadmap">Roadmap</a> ·
   <a href="#fun-corner">Fun&nbsp;corner</a> ·
