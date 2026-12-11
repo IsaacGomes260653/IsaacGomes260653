@@ -63,22 +63,22 @@
 <!-- ATIVIDADE:INICIO -->
 <!-- Gerado pelo workflow atividade.yml a partir dos eventos públicos do GitHub. Não edite aqui. -->
 
+- 🔀 **[Fase 2c: layout B e linha do tempo da trajetória](https://github.com/IsaacGomes260653/IsaacGomes260653/pull/46)** · [IsaacGomes260653](https://github.com/IsaacGomes260653/IsaacGomes260653)<br>
+  <sub>PR mesclado · <em>Merged pull request</em> · 10/12/2026</sub>
+- 🔀 **[feat: tecnologias e certificados na identidade do perfil](https://github.com/IsaacGomes260653/IsaacGomes260653/pull/45)** · [IsaacGomes260653](https://github.com/IsaacGomes260653/IsaacGomes260653)<br>
+  <sub>PR mesclado · <em>Merged pull request</em> · 10/12/2026</sub>
+- 🔀 **[chore: limpeza do calendário 3D e alt vazio nas divisórias](https://github.com/IsaacGomes260653/IsaacGomes260653/pull/44)** · [IsaacGomes260653](https://github.com/IsaacGomes260653/IsaacGomes260653)<br>
+  <sub>PR mesclado · <em>Merged pull request</em> · 10/12/2026</sub>
+- 🔀 **[feat: frase digitando e divisória próprias, sem o calendário 3D repetido](https://github.com/IsaacGomes260653/IsaacGomes260653/pull/43)** · [IsaacGomes260653](https://github.com/IsaacGomes260653/IsaacGomes260653)<br>
+  <sub>PR mesclado · <em>Merged pull request</em> · 10/12/2026</sub>
+- 🔀 **[feat: atualiza o perfil com o Ciranda e o estudo de JavaScript](https://github.com/IsaacGomes260653/IsaacGomes260653/pull/42)** · [IsaacGomes260653](https://github.com/IsaacGomes260653/IsaacGomes260653)<br>
+  <sub>PR mesclado · <em>Merged pull request</em> · 10/12/2026</sub>
 - 🔀 **[docs(readme): README no padrão dos outros repositórios](https://github.com/IsaacGomes260653/ciranda/pull/4)** · [ciranda](https://github.com/IsaacGomes260653/ciranda)<br>
   <sub>PR mesclado · <em>Merged pull request</em> · 09/12/2026</sub>
 - 🔀 **[docs(readme): identifica a disciplina no banner](https://github.com/IsaacGomes260653/ceub_projeto_seminario_web_2026-1/pull/2)** · [ceub\_projeto\_seminario\_web\_2026-1](https://github.com/IsaacGomes260653/ceub_projeto_seminario_web_2026-1)<br>
   <sub>PR mesclado · <em>Merged pull request</em> · 09/12/2026</sub>
 - 🔀 **[docs(readme): site original identificado, seção Testes e selo do CI](https://github.com/IsaacGomes260653/ciranda/pull/3)** · [ciranda](https://github.com/IsaacGomes260653/ciranda)<br>
   <sub>PR mesclado · <em>Merged pull request</em> · 08/12/2026</sub>
-- 🔀 **[fix: expiração da reserva ao carregar, aviso de armazenamento, versão dos dados, testes e CI](https://github.com/IsaacGomes260653/ciranda/pull/2)** · [ciranda](https://github.com/IsaacGomes260653/ciranda)<br>
-  <sub>PR mesclado · <em>Merged pull request</em> · 08/12/2026</sub>
-- 🔀 **[docs(readme): créditos do grupo e README reorganizado](https://github.com/IsaacGomes260653/ciranda/pull/1)** · [ciranda](https://github.com/IsaacGomes260653/ciranda)<br>
-  <sub>PR mesclado · <em>Merged pull request</em> · 08/12/2026</sub>
-- ⬆️ **[`feature/filtro-categoria`](https://github.com/IsaacGomes260653/minimercadob/commit/cc01dbddcfacc74fa736f13240cafed5108d78b6)** · [minimercadob](https://github.com/IsaacGomes260653/minimercadob)<br>
-  <sub>Commits enviados · <em>Pushed commits</em> · 03/12/2026</sub>
-- ⬆️ **[`feature/filtro-categoria`](https://github.com/IsaacGomes260653/minimercadob/commit/6ac0a87273519f97f48d0575a420783ab28bd5a2)** · [minimercadob](https://github.com/IsaacGomes260653/minimercadob)<br>
-  <sub>Commits enviados · <em>Pushed commits</em> · 01/12/2026</sub>
-- 📝 **[#1 Filtrar o catálogo por categoria](https://github.com/IsaacGomes260653/minimercadob/issues/1)** · [minimercadob](https://github.com/IsaacGomes260653/minimercadob)<br>
-  <sub>Issue aberta · <em>Opened issue</em> · 01/12/2026</sub>
 <!-- ATIVIDADE:FIM -->
 
 </details>
